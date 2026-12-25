@@ -1,0 +1,14 @@
+{
+  "ejercicio": "ej4",
+  "operacion": "buscar_obras",
+  "url_solicitada": "https://api.openalex.org/works?search=persistent+identifiers+FAIR&per-page=3",
+  "url_final": "https://api.openalex.org/works?search=persistent+identifiers+FAIR&per-page=3",
+  "estado_http": 200,
+  "parametros": {
+    "search": "persistent identifiers FAIR",
+    "per-page": 3
+  },
+  "content_type": "application/json",
+  "fecha_http": "Fri, 25 Dec 2026 17:12:04 GMT",
+  "guardada_utc": "2026-12-25T17:12:04.089802+00:00"
+}

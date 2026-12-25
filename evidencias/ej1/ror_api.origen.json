@@ -1,0 +1,12 @@
+{
+  "ejercicio": "ej1",
+  "operacion": "consulta_ror",
+  "url_solicitada": "https://api.ror.org/v2/organizations/03yrm5c26",
+  "url_final": "https://api.ror.org/v2/organizations/03yrm5c26",
+  "estado_http": 200,
+  "parametros": {},
+  "content_type": "application/json",
+  "fecha_http": "Fri, 25 Dec 2026 16:54:12 GMT",
+  "guardada_utc": "2026-12-25T16:54:12.047889+00:00",
+  "saltos": []
+}

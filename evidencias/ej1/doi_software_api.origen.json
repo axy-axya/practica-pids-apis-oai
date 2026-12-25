@@ -1,0 +1,12 @@
+{
+  "ejercicio": "ej1",
+  "operacion": "consulta_doi_software",
+  "url_solicitada": "https://api.datacite.org/dois/10.5281/zenodo.7391890",
+  "url_final": "https://api.datacite.org/dois/10.5281/zenodo.7391890",
+  "estado_http": 200,
+  "parametros": {},
+  "content_type": "application/json; charset=utf-8",
+  "fecha_http": "Fri, 25 Dec 2026 16:54:08 GMT",
+  "guardada_utc": "2026-12-25T16:54:08.314178+00:00",
+  "saltos": []
+}

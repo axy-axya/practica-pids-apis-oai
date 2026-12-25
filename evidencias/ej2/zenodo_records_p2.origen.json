@@ -1,0 +1,14 @@
+{
+  "ejercicio": "ej2",
+  "operacion": "ListRecords_p2",
+  "url_solicitada": "https://zenodo.org/oai2d?verb=ListRecords&resumptionToken=.eJxdjs1u4jAAhN_F16WV7YRI4dYfYhqIWSJiO75Ujh1IsAMRBBKo-u5l29N2NJq5fBrNBziVpQET-DgOvBCPPYgxDgM89kegVdsSTPAI2F4dtycw-QCb46EBE4Ah9h4QfEB4DeHk23--E4zAed_V7n8GBb-YpuyUUZ36eyw39XCHD6p-Nxp8jsBJHw_Ovdf3TyAi7pzjAUnCNjkOz4Yw30QhMtzZ132EpIjHjFSusNIZQg9Pg-TFa1wbHBPmpr5ila_scMlFfMki6j39E1bPwcLnqWVVmSGX4zRjNiTZPqYa-91SJMMqlSuFK8FgNV8zOs_FFuacdWnWBrlwPzs3xvfija-teyvI8JLYNlMEzZUXRcmULuhOe3KQN4XimfFatWRRtcKmV4TeuJDzJaHpz86F9mnG9S7v01nWcztkmqBEQQYlRhs6bWPTT58Xs9YVTWiLK-r1vRcitoWI7__Dq5wlnW7YrvBiq6_oKjm96GbVmZ0-Jy9-Dz6_AGSVl_A.ay6ftQ._FRZbqd8E6Gx_4uJpdHHg88ZkfE",
+  "url_final": "https://zenodo.org/oai2d?verb=ListRecords&resumptionToken=.eJxdjs1u4jAAhN_F16WV7YRI4dYfYhqIWSJiO75Ujh1IsAMRBBKo-u5l29N2NJq5fBrNBziVpQET-DgOvBCPPYgxDgM89kegVdsSTPAI2F4dtycw-QCb46EBE4Ah9h4QfEB4DeHk23--E4zAed_V7n8GBb-YpuyUUZ36eyw39XCHD6p-Nxp8jsBJHw_Ovdf3TyAi7pzjAUnCNjkOz4Yw30QhMtzZ132EpIjHjFSusNIZQg9Pg-TFa1wbHBPmpr5ila_scMlFfMki6j39E1bPwcLnqWVVmSGX4zRjNiTZPqYa-91SJMMqlSuFK8FgNV8zOs_FFuacdWnWBrlwPzs3xvfija-teyvI8JLYNlMEzZUXRcmULuhOe3KQN4XimfFatWRRtcKmV4TeuJDzJaHpz86F9mnG9S7v01nWcztkmqBEQQYlRhs6bWPTT58Xs9YVTWiLK-r1vRcitoWI7__Dq5wlnW7YrvBiq6_oKjm96GbVmZ0-Jy9-Dz6_AGSVl_A.ay6ftQ._FRZbqd8E6Gx_4uJpdHHg88ZkfE",
+  "estado_http": 200,
+  "parametros": {
+    "verb": "ListRecords",
+    "resumptionToken": ".eJxdjs1u4jAAhN_F16WV7YRI4dYfYhqIWSJiO75Ujh1IsAMRBBKo-u5l29N2NJq5fBrNBziVpQET-DgOvBCPPYgxDgM89kegVdsSTPAI2F4dtycw-QCb46EBE4Ah9h4QfEB4DeHk23--E4zAed_V7n8GBb-YpuyUUZ36eyw39XCHD6p-Nxp8jsBJHw_Ovdf3TyAi7pzjAUnCNjkOz4Yw30QhMtzZ132EpIjHjFSusNIZQg9Pg-TFa1wbHBPmpr5ila_scMlFfMki6j39E1bPwcLnqWVVmSGX4zRjNiTZPqYa-91SJMMqlSuFK8FgNV8zOs_FFuacdWnWBrlwPzs3xvfija-teyvI8JLYNlMEzZUXRcmULuhOe3KQN4XimfFatWRRtcKmV4TeuJDzJaHpz86F9mnG9S7v01nWcztkmqBEQQYlRhs6bWPTT58Xs9YVTWiLK-r1vRcitoWI7__Dq5wlnW7YrvBiq6_oKjm96GbVmZ0-Jy9-Dz6_AGSVl_A.ay6ftQ._FRZbqd8E6Gx_4uJpdHHg88ZkfE"
+  },
+  "content_type": "text/xml; charset=utf-8",
+  "fecha_http": "Fri, 25 Dec 2026 16:54:14 GMT",
+  "guardada_utc": "2026-12-25T16:54:14.353564+00:00"
+}

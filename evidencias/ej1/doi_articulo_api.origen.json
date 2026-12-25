@@ -1,0 +1,12 @@
+{
+  "ejercicio": "ej1",
+  "operacion": "consulta_doi_articulo",
+  "url_solicitada": "https://api.crossref.org/works/10.1038/sdata.2016.18",
+  "url_final": "https://api.crossref.org/works/10.1038/sdata.2016.18",
+  "estado_http": 200,
+  "parametros": {},
+  "content_type": "application/json",
+  "fecha_http": "Fri, 25 Dec 2026 16:54:09 GMT",
+  "guardada_utc": "2026-12-25T16:54:09.009091+00:00",
+  "saltos": []
+}

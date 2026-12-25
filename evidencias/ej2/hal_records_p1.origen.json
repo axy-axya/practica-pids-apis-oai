@@ -1,0 +1,16 @@
+{
+  "ejercicio": "ej2",
+  "operacion": "ListRecords_p1",
+  "url_solicitada": "https://api.archives-ouvertes.fr/oai/hal/?verb=ListRecords&metadataPrefix=oai_dc&from=2024-01-01&until=2024-01-02",
+  "url_final": "https://api.archives-ouvertes.fr/oai/hal/?verb=ListRecords&metadataPrefix=oai_dc&from=2024-01-01&until=2024-01-02",
+  "estado_http": 200,
+  "parametros": {
+    "verb": "ListRecords",
+    "metadataPrefix": "oai_dc",
+    "from": "2024-01-01",
+    "until": "2024-01-02"
+  },
+  "content_type": "text/xml; charset=utf-8",
+  "fecha_http": "Fri, 25 Dec 2026 16:54:16 GMT",
+  "guardada_utc": "2026-12-25T16:54:19.070977+00:00"
+}

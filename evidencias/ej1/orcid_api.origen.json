@@ -1,0 +1,12 @@
+{
+  "ejercicio": "ej1",
+  "operacion": "consulta_orcid",
+  "url_solicitada": "https://pub.orcid.org/v3.0/0000-0001-6960-357X/person",
+  "url_final": "https://pub.orcid.org/v3.0/0000-0001-6960-357X/person",
+  "estado_http": 200,
+  "parametros": {},
+  "content_type": "application/json;charset=UTF-8",
+  "fecha_http": "Fri, 25 Dec 2026 16:54:09 GMT",
+  "guardada_utc": "2026-12-25T16:54:09.635751+00:00",
+  "saltos": []
+}

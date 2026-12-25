@@ -1,0 +1,12 @@
+{
+  "ejercicio": "ej1",
+  "operacion": "consulta_doi_dataset",
+  "url_solicitada": "https://api.datacite.org/dois/10.5281/zenodo.10396807",
+  "url_final": "https://api.datacite.org/dois/10.5281/zenodo.10396807",
+  "estado_http": 200,
+  "parametros": {},
+  "content_type": "application/json; charset=utf-8",
+  "fecha_http": "Fri, 25 Dec 2026 16:54:07 GMT",
+  "guardada_utc": "2026-12-25T16:54:07.758869+00:00",
+  "saltos": []
+}

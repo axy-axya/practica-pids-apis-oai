@@ -1,0 +1,1835 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-stylesheet type="text/xsl" href="/static/oai2.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-12-25T16:54:13Z</responseDate>
+  <request resumptionToken=".eJxdjs1u4jAAhN_F16WV7YRI4dYfYhqIWSJiO75Ujh1IsAMRBBKo-u5l29N2NJq5fBrNBziVpQET-DgOvBCPPYgxDgM89kegVdsSTPAI2F4dtycw-QCb46EBE4Ah9h4QfEB4DeHk23--E4zAed_V7n8GBb-YpuyUUZ36eyw39XCHD6p-Nxp8jsBJHw_Ovdf3TyAi7pzjAUnCNjkOz4Yw30QhMtzZ132EpIjHjFSusNIZQg9Pg-TFa1wbHBPmpr5ila_scMlFfMki6j39E1bPwcLnqWVVmSGX4zRjNiTZPqYa-91SJMMqlSuFK8FgNV8zOs_FFuacdWnWBrlwPzs3xvfija-teyvI8JLYNlMEzZUXRcmULuhOe3KQN4XimfFatWRRtcKmV4TeuJDzJaHpz86F9mnG9S7v01nWcztkmqBEQQYlRhs6bWPTT58Xs9YVTWiLK-r1vRcitoWI7__Dq5wlnW7YrvBiq6_oKjm96GbVmZ0-Jy9-Dz6_AGSVl_A.ay6ftQ._FRZbqd8E6Gx_4uJpdHHg88ZkfE" verb="ListRecords">https://zenodo.org/oai2d</request>
+  <ListRecords>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435558</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>amyschmid</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This release contains code and raw data associated with the manuscript in print in Nucleic Acids Research, BioRxiv doi: &amp;lt;a href="https://doi.org/10.1101/2023.08.16.553580"&amp;gt;https://doi.org/10.1101/2023.08.16.553580&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435558</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435558</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/amyschmid/troR/tree/troR_release1</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435557</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>amyschmid/troR: TroR is the primary regulator of the iron homeostasis transcription network in the halophilic archaeon Haloferax volcanii</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435158</identifier>
+        <datestamp>2023-10-12T12:28:55Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>ZZlab412</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Scripts of data progressing for the original innovation article entitled &amp;quot;maternal vitamin B1 is a determinant for the fate of primordial follicle formation in offspring&amp;quot;.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435158</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435158</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/ZZlab412/Murine-thiamine-DATA/tree/V1</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435157</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>ZZlab412/Murine-thiamine-DATA: Scripts of data progressing for the original innovation article entitled "maternal vitamin B1 is a determinant for the fate of primordial follicle formation in offspring".</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8119156</identifier>
+        <datestamp>2023-10-12T10:12:15Z</datestamp>
+        <setSpec>user-dryad</setSpec>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Deckel, Sarah</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Montane birds face several ecological challenges during the breeding season, including nest predators, competition for territory, and food availability. The continuing effects of climate change are causing shifts in these plant and animal communities, as well as changes in abiotic factors such as increased temperature and precipitation effects, adding additional stressors that could affect nest survival, putting their populations at risk. The Swainson's thrush (&amp;lt;em&amp;gt;Catharus ustulatus&amp;lt;/em&amp;gt;) is migratory songbird which is moderately common and breeds along a wide elevation gradient within this system (200-1,250m). Populations of Swainson's thrush were once declining, though recent research shows their ranges to be shifting downwards, potentially as the result of increased precipitation and temperature at higher elevations. Although lower elevations might be more favorable in terms of climactic conditions, nest predation is higher at lower elevations in other systems. Thus, this species might be faced with the opposing pressures of adverse climactic conditions at higher elevations and increased predation at lower elevations. Nest survival is a fundamental process to population size, and therefore, is important in evaluating how montane breeding birds are adjusting to the changing climate. We monitored nests of Swainson's thrush along an elevation gradient in the White Mountain National Forest in New Hampshire in 2016, 2018, 2019 and 2021 at two sites: Mt. Jefferson (500-1,250m) and Bartlett Experimental Forest (200-300m). We found a significant negative effect of rain intensity (millimeters per hour per day) as well as a negative interaction effect of elevation with minimum daily temperature and average daily temperature, on the daily survival rate of Swainson's thrush. Our results provide evidence that nesting survival of montane breeding birds could be at risk as heavier precipitation events become more frequent and intense, a likely outcome due to the changing climate within the White Mountains and other montane ecosystems, putting other passerine species at risk in this system. &amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>&amp;lt;p&amp;gt;R studio is needed to open the file(s), but RMark is needed to run the code.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: U.S. Forest Service&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/100006959&amp;lt;br&amp;gt;Award Number: &amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: National Science Foundation&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001&amp;lt;br&amp;gt;Award Number: &amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5061/dryad.d51c5b073</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8119156</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8087925</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8087927</dc:relation>
+          <dc:relation>https://zenodo.org/communities/dryad/</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Zero v1.0 Universal</dc:rights>
+          <dc:rights>https://creativecommons.org/publicdomain/zero/1.0/legalcode</dc:rights>
+          <dc:subject>RMark</dc:subject>
+          <dc:subject>nest survival</dc:subject>
+          <dc:subject>daily survival rates</dc:subject>
+          <dc:subject>montane</dc:subject>
+          <dc:subject>breeding birds</dc:subject>
+          <dc:title>Data from: Factors affecting the nesting success of Swainson's thrush (Catharus ustulatus) along an elevational gradient</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:7985737</identifier>
+        <datestamp>2023-10-12T12:24:22Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Kunzmann</dc:creator>
+          <dc:date>2023-06-02</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;I. Executive summary&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;The Austrian Science Fund (FWF), which is Austria&amp;#39;s main funding organisation for basic research, encourages and helps all project leaders and project staff members to make their peer-reviewed research results freely available on the Internet. Any exceptions must be clearly indicated and justified. For projects that started after 1 January 2015, open access has been compulsory for all peer-reviewed publications. All principal investigators in FWF-funded projects are obliged to submit a final report within four months of completing their projects.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;In 2022, a total of 575 final reports were submitted to the FWF, 38 of which could not report any publications so far. The publications and other data mentioned in those reports are archived and analysed by the FWF. This report examines the state of compliance with open access requirements for peer-reviewed publications on the basis of final project reports submitted in the year 2022.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Main findings:&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-A total of 8,312 publications were listed in the final project reports submitted in 2022.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-Of those publications, 6,631 were conclusively identified as peer-reviewed.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-Regarding compliance with the FWF&amp;#39;s Open Access Policy, the analysis shows that 85% of the peer-reviewed publications listed in the final project reports submitted in 2022 were openly accessible&amp;nbsp; (2015: 83%, 2016: 92%, 2017: 90%, 2018: 92%, 2019: 89%, 2020: 84%, 2021 82%).&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-The most frequently chosen option was hybrid open access (36%). The share of gold open access was 29%, the share of green open access 20%, and no open access 15%.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-The majority of peer-reviewed publications submitted were journal articles (85%), 86% of which were openly accessible.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-The lowest rate of compliance with the FWF&amp;#39;s Open Access Policy could be found in editions, contributions to edited volumes, and monographs 41%).&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-The absolute number of publications listed in final reports in 2022 included 354 publications that were mentioned several times in different projects; however, those repetitions did not&amp;nbsp; affect the relative share of open access publications (85%).&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;II. Bias&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;All publications were submitted to the FWF via a research documentation system (provided by &amp;copy;Researchfish), in which FWF-funded researchers are able to enter and update their research data on an ongoing basis. The last check of the open access status was performed in March 2023. In some cases, the embargo period may have already expired, and publications labelled &amp;lsquo;closed&amp;rsquo; in the FWF&amp;rsquo;s database may now be accessible through green open access.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Whenever the status &amp;lsquo;peer-reviewed&amp;rsquo; could not be clearly identified according to the FWF&amp;rsquo;s guidelines, the publications were classified as non-peer reviewed.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Openly available non-peer reviewed publications were entered as &amp;#39;openly available&amp;rsquo;.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.7985737</dc:identifier>
+          <dc:identifier>oai:zenodo.org:7985737</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.7985736</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Open Access</dc:subject>
+          <dc:subject>Open Science</dc:subject>
+          <dc:subject>Academic Publishing</dc:subject>
+          <dc:subject>Scholarly Communications</dc:subject>
+          <dc:subject>Library Studies</dc:subject>
+          <dc:title>Austrian Science Fund (FWF) Open Access Compliance Monitoring 2022</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:5126482</identifier>
+        <datestamp>2023-10-12T12:31:04Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Kunzmann, Martina</dc:creator>
+          <dc:date>2021-07-23</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;I. Executive summary&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;The Austrian Science Fund (FWF), which is Austria&amp;#39;s main funding organisation for basic research, encourages and helps all project leaders and project staff members to make their peer-reviewed research results freely available on the Internet. Any exceptions must be clearly indicated and justified. For projects that started after 1 January 2015, open access has been compulsory for all peer-reviewed publications. All principal investigators in FWF-funded projects are obliged to submit a final report within four months of completing their projects.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;In 2020, a total of 483 final reports were submitted to the FWF, 32 of which could not report any publications so far. The publications and other data mentioned in those reports are archived and analysed by the FWF. This report examines the state of compliance with open access requirements for peer-reviewed publications on the basis of final project reports submitted in the year 2020.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;2020 shows a significant decline in the number of publications compared to 2019. This decline can be explained by the fact that 15% fewer final project reports were received as a result of weaker funding years in the mid-2010s as well as an increased shift of final report submissions from 2020 to later points in time (&amp;lsquo;corona effect&amp;rsquo;). Especially in the programmes with the highest number of publications (Doctoral Programmes, Special Research Programmes) as well as in programmes with many projects (Stand-Alone Projects, International Projects), there were fewer final project reports submitted, which has a massive impact on the total number of publications. It must be taken into account that the method (recording the number of publications via final project reports) is a look into the past, as the final project reports show publications that were produced in previous years during the project term. The publication activity in relation to the year of publication itself is relatively constant according to databases such as Dimensions. Due to the automation of the monitoring processes and the introduction of Plan S of cOAlition S, the category of &amp;lsquo;Other open access&amp;rsquo; (self-archiving in a non-maintained repository, homepage, or archiving of preprints), which was previously determined manually, is no longer taken into account, and thus the open access share of peer-reviewed publications has decreased compared to previous years.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Main findings:&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-A total of 6,196 publications were listed in the final project reports submitted in 2020.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-Of those publications, 4,809 were conclusively identified as peer-reviewed.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-Regarding compliance with the FWF&amp;#39;s Open Access Policy, the analysis shows that 84% of the peer-reviewed publications listed in the final project reports submitted in 2020 were openly accessible (2015: 83%, 2016: 92%, 2017: 90%, 2018: 92%, 2019: 89%).&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-The most frequently chosen option was hybrid open access (40%). The share of old open access was 21%, the share of green open access 23%, and no open access 16%.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-The majority of peer-reviewed publications submitted were journal articles (89%), 88% of which were openly accessible.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-The lowest rate of compliance with the FWF&amp;#39;s Open Access Policy could be found in editions, contributions to edited volumes, and monographs (38%).&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-The absolute number of publications listed in final reports in 2020 included 362 publications that were mentioned several times in different projects; however, those repetitions did not ultimately affect the relative share of open access publications (83%).&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;II. Bias&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Most of the publications were submitted to the FWF via a research documentation system (provided by &amp;copy;Researchfish), in which FWF-funded researchers are able to enter and update their research data on an ongoing basis. The last check of the open access status was performed in March 2020. In some cases, the embargo period may have already expired, and publications labelled &amp;lsquo;no open access&amp;rsquo; in the FWF&amp;rsquo;s database may now be accessible through green open access.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Whenever the status &amp;lsquo;peer-reviewed&amp;rsquo; could not be clearly identified according to the FWF&amp;rsquo;s guidelines, the publications were classified as non-peer reviewed.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Openly available non-peer reviewed publications were entered as &amp;#39;openly available&amp;rsquo;.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.5126482</dc:identifier>
+          <dc:identifier>oai:zenodo.org:5126482</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.5126481</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Open Access</dc:subject>
+          <dc:subject>Open Science</dc:subject>
+          <dc:subject>Academic Publishing</dc:subject>
+          <dc:subject>Scholarly Communication</dc:subject>
+          <dc:subject>Library Studies</dc:subject>
+          <dc:title>Austrian Science Fund (FWF) Open Access Compliance Monitoring 2020</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435463</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Hansen, Lasse</dc:creator>
+          <dc:creator>Renbo Olsen, Ludvig</dc:creator>
+          <dc:creator>Enevoldsen, Kenneth</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>A Python library for calculating a large variety of metrics from text</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435463</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435463</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/HLasse/TextDescriptives/tree/v2.7.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.6326975</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Apache License 2.0</dc:rights>
+          <dc:rights>http://www.apache.org/licenses/LICENSE-2.0</dc:rights>
+          <dc:subject>Python</dc:subject>
+          <dc:subject>NLP</dc:subject>
+          <dc:subject>spacy</dc:subject>
+          <dc:subject>readability</dc:subject>
+          <dc:subject>feature extraction</dc:subject>
+          <dc:subject>natural language processing</dc:subject>
+          <dc:title>TextDescriptives: A Python package for calculating a large variety of metrics from text</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435525</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>LaviFechete</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>No description provided.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435525</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435525</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/LaviFechete/Lotus_Single_Cell/tree/1.0.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435524</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>LaviFechete/Lotus_Single_Cell: Initial release</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433717</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Max Weiner</dc:creator>
+          <dc:creator>Christoph Renzing</dc:creator>
+          <dc:creator>Matthias Schmidtchen</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>IMPORTANT: the 2.1.0 release was yanked on PyPI and is discouraged to use
+&amp;lt;p&amp;gt;This is due to the name change after release #91  to be able to use &amp;lt;code&amp;gt;~=2.1&amp;lt;/code&amp;gt; version constraint for depending on this.&amp;lt;/p&amp;gt;
+Major changes
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Renaming of the &amp;lt;code&amp;gt;thermal_capacity&amp;lt;/code&amp;gt; hook to &amp;lt;code&amp;gt;specific_heat_capacity&amp;lt;/code&amp;gt; #91 &amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Improve plotting in reprs #95 #96 c37390a9&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+Minor changes
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Patching Multi geometries as single ones fe3d6cb8 394177dc&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433717</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433717</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/pyroll-project/pyroll-core/tree/v2.1.1</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.7817100</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>pyroll-project/pyroll-core: v2.1.1</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435100</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Kostas Mammas</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This is the first pre-production release of &amp;lt;code&amp;gt;droughtR&amp;lt;/code&amp;gt;. An R package for non-stationary meteorological drought monitoring&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435100</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435100</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/mammask/droughtR/tree/v1.0.0-alpha</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435099</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>mammask/droughtR: v1.0.0-alpha</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8336820</identifier>
+        <datestamp>2023-10-12T02:53:53Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Chen, Yiming</dc:creator>
+          <dc:creator>Liu, Yu</dc:creator>
+          <dc:creator>Xiahou, Tangfan</dc:creator>
+          <dc:date>2023-09-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Codes and Data for &amp;lt;em&amp;gt;Dynamic Inspection and Maintenance Scheduling for Multi-State Systems with Time-Varying Demand: Proximal Policy Optimization&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8336820</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8336820</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8336819</dc:relation>
+          <dc:rights>info:eu-repo/semantics/restrictedAccess</dc:rights>
+          <dc:title>Codes and Data for Dynamic Inspection and Maintenance Scheduling for Multi-State Systems with Time-Varying Demand: Proximal Policy Optimization</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435478</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Robert Szabla</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>Daliview - a PyMOL GUI for DALI</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435478</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435478</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/rszabla/daliview/tree/v1.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435477</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>rszabla/daliview: Daliview v1.0</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435345</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>daisukenaito</dc:creator>
+          <dc:creator>Akio Taniguchi</dc:creator>
+          <dc:creator>take</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This release only fixed a wrong version written in &amp;lt;code&amp;gt;pyproject.toml&amp;lt;/code&amp;gt;.&amp;lt;/p&amp;gt;
+What's Changed
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Fix package version written in pyproject.toml by @astropenguin in &amp;lt;a href="https://github.com/deshima-dev/dmerge/pull/19"&amp;gt;https://github.com/deshima-dev/dmerge/pull/19&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Full Changelog&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/deshima-dev/dmerge/compare/v2.1.0...v2.1.1"&amp;gt;https://github.com/deshima-dev/dmerge/compare/v2.1.0...v2.1.1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435345</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435345</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/deshima-dev/dmerge/tree/v2.1.1</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435224</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>deshima-dev/dmerge: v2.1.1 (2023-10-12)</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8084512</identifier>
+        <datestamp>2023-10-12T03:36:19Z</datestamp>
+        <setSpec>user-dryad</setSpec>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Lee, Isaiah Paolo Atienza</dc:creator>
+          <dc:creator>Eldakar, Omar Tonsi</dc:creator>
+          <dc:creator>Gogarten, Johann Peter</dc:creator>
+          <dc:creator>Andam, Cheryl</dc:creator>
+          <dc:date>2023-10-11</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Prosocial behavior is ubiquitous despite the relative fitness costs carried by cooperative individuals. However, the stability of cooperation in populations is fragile, and often maintained through enforcement. We propose that homologous recombination provides such a mechanism in bacteria. Using an agent-based model of recombination in a population of bacteria playing a public goods game, we demonstrate how changes in recombination rate affect the proportion of cooperating cells. In our model, recombination converts cells to a different strategy, either freeloading (cheaters) or cooperation, based on the strategies of neighboring cells and the recombination rate. Increasing the recombination rate expands the parameter space in which cooperators dominate freeloaders. However, increasing the recombination rate alone is neither sufficient nor necessary. Intermediate benefits of cooperation, lower population viscosity, and higher population size can promote cooperation in a population of cheater strains. Our findings demonstrate how recombination influences the persistence of cooperative behavior in bacteria. &amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>&amp;lt;p&amp;gt;Application and version used for the software file: NetLogo v.6.1.1&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: National Science Foundation&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001&amp;lt;br&amp;gt;Award Number: 2055120&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: National Science Foundation&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/501100008982&amp;lt;br&amp;gt;Award Number: 1716046&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: University of New Hampshire&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/100008284&amp;lt;br&amp;gt;Award Number: &amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: University of the Philippines&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/501100007421&amp;lt;br&amp;gt;Award Number: OVPAA-BPhD-2022-03&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5061/dryad.9ghx3ffnc</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8084512</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8431196</dc:relation>
+          <dc:relation>https://zenodo.org/communities/dryad/</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Zero v1.0 Universal</dc:rights>
+          <dc:rights>https://creativecommons.org/publicdomain/zero/1.0/legalcode</dc:rights>
+          <dc:subject>netlogo</dc:subject>
+          <dc:subject>agent-based model</dc:subject>
+          <dc:subject>cooperation</dc:subject>
+          <dc:subject>recombination</dc:subject>
+          <dc:subject>Horizontal gene transfer</dc:subject>
+          <dc:title>Data from: Recombination as an enforcement mechanism of prosocial behavior in cooperating bacteria</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434867</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Nico Matentzoglu</dc:creator>
+          <dc:creator>Charles Tapley Hoyt</dc:creator>
+          <dc:creator>jie zheng</dc:creator>
+          <dc:creator>Nicole Vasilevsky</dc:creator>
+          <dc:creator>Chris Mungall</dc:creator>
+          <dc:creator>Alan Ruttenberg</dc:creator>
+          <dc:creator>James A. Overton</dc:creator>
+          <dc:creator>David Osumi-Sutherland</dc:creator>
+          <dc:creator>Melanie Courtot</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>What's Changed
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Fix the mysterious "Barry Smith Warning" by @matentzn in &amp;lt;a href="https://github.com/information-artifact-ontology/ontology-metadata/pull/147"&amp;gt;https://github.com/information-artifact-ontology/ontology-metadata/pull/147&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Add &amp;lt;code&amp;gt;OMO:0003011&amp;lt;/code&amp;gt; "latin term" by @cthoyt in &amp;lt;a href="https://github.com/information-artifact-ontology/ontology-metadata/pull/152"&amp;gt;https://github.com/information-artifact-ontology/ontology-metadata/pull/152&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Add INN synonym type by @cthoyt in &amp;lt;a href="https://github.com/information-artifact-ontology/ontology-metadata/pull/150"&amp;gt;https://github.com/information-artifact-ontology/ontology-metadata/pull/150&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Fix template and merge inn and latin by @matentzn in &amp;lt;a href="https://github.com/information-artifact-ontology/ontology-metadata/pull/153"&amp;gt;https://github.com/information-artifact-ontology/ontology-metadata/pull/153&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Update release files 12 oct 2023 by @matentzn in &amp;lt;a href="https://github.com/information-artifact-ontology/ontology-metadata/pull/154"&amp;gt;https://github.com/information-artifact-ontology/ontology-metadata/pull/154&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Full Changelog&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/information-artifact-ontology/ontology-metadata/compare/v2023-08-23...v2023-10-12"&amp;gt;https://github.com/information-artifact-ontology/ontology-metadata/compare/v2023-08-23...v2023-10-12&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434867</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434867</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/information-artifact-ontology/ontology-metadata/tree/v2023-10-12</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.7654993</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>information-artifact-ontology/ontology-metadata: October 2023 release</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:6922447</identifier>
+        <datestamp>2023-10-12T10:57:16Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+        <setSpec>user-irccs-medea</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Fabio Alexander Storm</dc:creator>
+          <dc:creator>Davide Felice Redaelli</dc:creator>
+          <dc:date>2022-07-28</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Data was collected for each condition (3D-printed brace, conventional brace, unbraced) for 60 seconds with patients in a standing posture, open eyes and both feet together.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>This research was funded by EMPATIA@Lecco Empowerment del Paziente In cAsa— Bando Emblematico Fondazione Cariplo 2016 and Regione Lombardia and by the Italian Ministry of Health (Ricerca Corrente 2022 awarded to E. Biffi).</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.6922447</dc:identifier>
+          <dc:identifier>oai:zenodo.org:6922447</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/irccs-medea/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.6922446</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Postural stability metrics associated to the publication: Additive manufacturing of spinal braces: evaluation of production process and postural stability in patients with scoliosis</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433798</identifier>
+        <datestamp>2023-10-12T14:26:55Z</datestamp>
+        <setSpec>user-caa2023</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Polanyi, Tamas</dc:creator>
+          <dc:creator>Manney, Shelby</dc:creator>
+          <dc:date>2023-10-11</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Cultural resources management in the American Southwest rely mostly on conventional surface survey to establish the presence, distribution, and preservation level of cultural resources. Large swaths of the subcontinent have been covered by pedestrian surveyors since the early boom in cultural resources management. Despite growing criticism of its reliability there are only few signs of modifying survey standards. For example, there is an increasing effort to establish archaeological predicative models to guide survey effort. However, the systematic application of remote sensing survey technologies and their integration into resources management standards has received much less attention. With a long-term research project supported by the Arizona Army National Guard, we seek to remedy this omission and establish a comprehensive survey protocol with the capacity to seamlessly integrate instrumental and conventional survey methods, facilitate cross-disciplinary analysis, and support the comprehensive documentation and assessment of the archaeological&amp;nbsp; record for a more effective preservation of cultural heritage. This effort involves the standardization and integration of the use of transect recording unit or TRU-based surface surveys, passive and active airborne remote sensing, 3D modelling, multiscalar geophysical prospection, hydrological and vegetation surveys, and computational approaches to data integration and analysis. With a case study from central Arizona, we demonstrate the applicability and utility of this protocol. More specifically, we show that the combination of high-resolution local relief models (LRM) derived from airborne optical survey data using Structure from Motion (SfM) and dense image-matching algorithms and geophysical survey can identify hidden cultural resources.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433798</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433798</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/caa2023/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8310599</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>climate change, cultural heritage, airborne remote sensing, aerial photography, object based image analysis , template matching, American Southwest, military land management</dc:subject>
+          <dc:title>Integrated remote sensing approaches for large-scale assessment of cultural heritage: A case study from central Arizona</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435614</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Emily Ball</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>Code used in Ball et al., 2023 The importance of isentropic mixing in the formation of the Martian polar layered deposits</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435614</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435614</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/BrisClimate/PLD-analysis/tree/v1.0.1</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435613</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>BrisClimate/PLD-analysis: Release for Zenodo publication</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435332</identifier>
+        <datestamp>2023-10-12T14:26:56Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Irina Nikishina</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;binary dataset for identification of comparative sentences, sequence labelling dataset, stance classification dataset&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435332</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435332</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8434883</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Comparative Question Datasets for Russian</dc:title>
+          <dc:type>info:eu-repo/semantics/conferencePaper</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434938</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Vertesy, Abel</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Yearly update: Some new features&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>If you use this software, please cite it using these metadata.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434938</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434938</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/vertesy/MarkdownHelpers/tree/v0.2.5</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.5700926</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>vertesy/MarkdownHelpers</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433371</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Matthew Farr</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>No description provided.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433371</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433371</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/farrmt/Monarchs/tree/V1.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433370</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>farrmt/Monarchs: In Review after Revision</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433063</identifier>
+        <datestamp>2023-10-12T02:27:09Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Márcio José Mantau</dc:creator>
+          <dc:creator>Fabiane Barreto Vavassori Benitti</dc:creator>
+          <dc:date>2023-08-29</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Dataset of the paper &amp;quot;The Awareness Assessment Model: Measuring Awareness and Collaboration Support Over Participant&amp;#39;s Perspective&amp;quot;. This dataset contains the supplementary materials about:&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;+ the systematic mapping study;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;+ the taxonomy elaboration;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;+ the awareness assessment process;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;+expert panel validation;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;+ the case study validation;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;+ R scripts and observations.csv&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;For more information, please get in touch with us (marcio.mantau@gmail.com).&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433063</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433063</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8298950</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Awareness, Collaboration, Assessment Model, CSCW</dc:subject>
+          <dc:title>The Awareness Assessment Model repository</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8431196</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>user-dryad</setSpec>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Lee, Isaiah Paolo Atienza</dc:creator>
+          <dc:creator>Eldakar, Omar Tonsi</dc:creator>
+          <dc:creator>Gogarten, Johann Peter</dc:creator>
+          <dc:creator>Andam, Cheryl</dc:creator>
+          <dc:date>2023-10-11</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Prosocial behavior is ubiquitous despite the relative fitness costs carried by cooperative individuals. However, the stability of cooperation in populations is fragile, and often maintained through enforcement. We propose that homologous recombination provides such a mechanism in bacteria. Using an agent-based model of recombination in a population of bacteria playing a public goods game, we demonstrate how changes in recombination rate affect the proportion of cooperating cells. In our model, recombination converts cells to a different strategy, either freeloading (cheaters) or cooperation, based on the strategies of neighboring cells and the recombination rate. Increasing the recombination rate expands the parameter space in which cooperators dominate freeloaders. However, increasing the recombination rate alone is neither sufficient nor necessary. Intermediate benefits of cooperation, lower population viscosity, and higher population size can promote cooperation in a population of cheater strains. Our findings demonstrate how recombination influences the persistence of cooperative behavior in bacteria. &amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>&amp;lt;p&amp;gt;Application and version used for the software file: NetLogo v.6.1.1&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: National Science Foundation&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000001&amp;lt;br&amp;gt;Award Number: 2055120&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: National Science Foundation&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/501100008982&amp;lt;br&amp;gt;Award Number: 1716046&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: University of New Hampshire&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/100008284&amp;lt;br&amp;gt;Award Number: &amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: University of the Philippines&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/501100007421&amp;lt;br&amp;gt;Award Number: OVPAA-BPhD-2022-03&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8431196</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8431196</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5061/dryad.9ghx3ffnc</dc:relation>
+          <dc:relation>https://zenodo.org/communities/dryad/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.7638953</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>MIT License</dc:rights>
+          <dc:rights>https://opensource.org/licenses/MIT</dc:rights>
+          <dc:subject>netlogo</dc:subject>
+          <dc:subject>agent-based model</dc:subject>
+          <dc:subject>cooperation</dc:subject>
+          <dc:subject>recombination</dc:subject>
+          <dc:subject>Horizontal gene transfer</dc:subject>
+          <dc:title>Data from: Recombination as an enforcement mechanism of prosocial behavior in cooperating bacteria</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434426</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Francesco Cerini</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Dataset used for analysis in the paper &amp;lt;em&amp;gt;"Cerini, F.; Pardo, C.; Taurozzi, D.; Gambioli, B.; 
+Vignoli, L. Mutual Avoidance in the Spectacled Salamander and Centipede: A Discrepancy between Exploratory Field and Laboratory Data. Animals 2023, 13, x."&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434426</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434426</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/franzmatches/S.-perspicillata-S.-cingulata-co-occurrence/tree/v1.0.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8434425</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>franzmatches/S.-perspicillata-S.-cingulata-co-occurrence: Mutual Avoidance in the Spectacled Salamander and  Centipede: A Discrepancy between Exploratory Field and  Laboratory Data</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435438</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Rodrigo V Honorato</dc:creator>
+          <dc:creator>Arfon Smith</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>What's Changed
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Bump hypothesis from 6.68.3 to 6.70.0 by @dependabot in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/27"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/27&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Bump coverage from 7.2.1 to 7.2.2 by @dependabot in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/28"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/28&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Bump beautifulsoup4 from 4.11.2 to 4.12.0 by @dependabot in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/29"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/29&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Bump hypothesis from 6.70.0 to 6.70.2 by @dependabot in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/30"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/30&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Bump coverage from 7.2.2 to 7.2.3 by @dependabot in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/31"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/31&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Bump beautifulsoup4 from 4.12.0 to 4.12.2 by @dependabot in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/34"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/34&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Bump pytest from 7.2.2 to 7.3.0 by @dependabot in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/33"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/33&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Bump hypothesis from 6.70.2 to 6.71.0 by @dependabot in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/32"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/32&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Bump pytest from 7.3.0 to 7.3.1 by @dependabot in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/36"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/36&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Bump hypothesis from 6.71.0 to 6.72.0 by @dependabot in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/35"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/35&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Fix dev dependencies versions by @rvhonorato in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/41"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/41&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Retrieve only the experimentally characterized cazy by @rvhonorato in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/43"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/43&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+New Contributors
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;@dependabot made their first contribution in &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/pull/27"&amp;gt;https://github.com/rvhonorato/cazy-parser/pull/27&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Full Changelog&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/rvhonorato/cazy-parser/compare/v2.0.2...v2.0.3"&amp;gt;https://github.com/rvhonorato/cazy-parser/compare/v2.0.2...v2.0.3&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435438</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435438</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/rvhonorato/cazy-parser/tree/v2.0.3</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.595718</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>rvhonorato/cazy-parser: v2.0.3</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433343</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Pantazis Theotokis</dc:creator>
+          <dc:creator>James Ware</dc:creator>
+          <dc:creator>katjosephs</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;New release version v1.0&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;This release contains the latest updates to the Cardiac G2P curations.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The termimology in Allelic requirement and Disease-associated variant consequence now follow the latest GenCC recommendations and the Variant classes reported with evidence of pathogenicity has been updated to the latest SO terms.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;More information is available at &amp;lt;a href="https://clinicalgenome.org/"&amp;gt;https://clinicalgenome.org/&amp;lt;/a&amp;gt; , &amp;lt;a href="https://thegencc.org/"&amp;gt;https://thegencc.org/&amp;lt;/a&amp;gt; and &amp;lt;a href="http://www.sequenceontology.org/"&amp;gt;http://www.sequenceontology.org/&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The Cardiac G2P curations are available throught G2P at &amp;lt;a href="https://www.ebi.ac.uk/gene2phenotype/downloads/CardiacG2P.csv.gz"&amp;gt;https://www.ebi.ac.uk/gene2phenotype/downloads/CardiacG2P.csv.gz&amp;lt;/a&amp;gt;
+The manuscript is available as a pre-print at &amp;lt;a href="https://www.medrxiv.org/content/10.1101/2023.03.30.23287948v1"&amp;gt;https://www.medrxiv.org/content/10.1101/2023.03.30.23287948v1&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433343</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433343</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/ImperialCardioGenetics/G2P-Cardiac-Panel/tree/v1.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433342</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>ImperialCardioGenetics/G2P-Cardiac-Panel: v1.0</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434342</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Research Software Lab, Centre for Digital Humanities, Utrecht University</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>I-analyzer is a tool for exploring corpora (large collections of texts). You can use I-analyzer to find relevant documents, or to make visualisations to understand broader trends in the corpus. The interface is designed to be accessible for users of all skill levels.
+I-analyzer is primarily intended for academic research and higher education. We focus on data that is relevant for the humanities, but we are open to datasets that are relevant for other fields.</dc:description>
+          <dc:description>If you use this software, please cite it using the metadata from this file.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434342</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434342</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/UUDigitalHumanitieslab/I-analyzer/tree/v5.0.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8064133</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>MIT License</dc:rights>
+          <dc:rights>https://opensource.org/licenses/MIT</dc:rights>
+          <dc:subject>text-mining</dc:subject>
+          <dc:subject>corpus research</dc:subject>
+          <dc:subject>data visualization</dc:subject>
+          <dc:subject>elasticsearch</dc:subject>
+          <dc:subject>natural language processing</dc:subject>
+          <dc:title>I-Analyzer</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435107</identifier>
+        <datestamp>2023-10-12T14:34:38Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Xuesong Wang</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;What is this about:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;This project encompasses multiple plant species, primarily employing tools like FIMO and PMET index to search for homotypic motifs in the promoters across various plant species. We selected five different sources of motifs: &amp;lt;strong&amp;gt;CIS-BP2&amp;lt;/strong&amp;gt;, &amp;lt;strong&amp;gt;Franco-Zorrilla et al. 2014&amp;lt;/strong&amp;gt;, &amp;lt;strong&amp;gt;Jaspar plants non redundant 2022&amp;lt;/strong&amp;gt;, &amp;lt;strong&amp;gt;PlantTFDB&amp;lt;/strong&amp;gt; and &amp;lt;strong&amp;gt;Plant Cistrome DB&amp;lt;/strong&amp;gt;.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Our research delves into an extensive analysis of gene expression regulatory elements, aiming to unravel the mechanisms of plant gene expression regulation. For this purpose, we have pre-calculated a vast amount of data in order to identify promoter patterns that consistently appear across different species. These promoter patterns potentially play fundamental and crucial regulatory roles in each species.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;How to use it:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;All data are prepared for PMET-Shiny app:&amp;nbsp;&amp;lt;a href="https://github.com/duocang/PMET-Shiny-App"&amp;gt;https://github.com/duocang/PMET-Shiny-App&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;After downloading, all files are unzipped and put in the folder of &amp;lt;em&amp;gt;&amp;lt;strong&amp;gt;data/indexing&amp;lt;/strong&amp;gt;&amp;lt;/em&amp;gt; of PMET-Shiny.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435107</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435107</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8221142</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>motif</dc:subject>
+          <dc:subject>transcription factor</dc:subject>
+          <dc:subject>FIMO</dc:subject>
+          <dc:subject>PMET</dc:subject>
+          <dc:title>Homotypic motifs from 5 databases in the promoters of 21 plant species</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435115</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>云微</dc:creator>
+          <dc:creator>Officeyutong</dc:creator>
+          <dc:creator>littlefisher</dc:creator>
+          <dc:creator>ocfox</dc:creator>
+          <dc:creator>idea&amp;steps</dc:creator>
+          <dc:creator>saivian1</dc:creator>
+          <dc:creator>oluceps</dc:creator>
+          <dc:creator>CH3CHOHCH3</dc:creator>
+          <dc:creator>FoxVolant</dc:creator>
+          <dc:creator>Dexian YI</dc:creator>
+          <dc:creator>gui-yue</dc:creator>
+          <dc:creator>JiaHuann</dc:creator>
+          <dc:creator>刘凌泽</dc:creator>
+          <dc:creator>BestWish</dc:creator>
+          <dc:creator>Mohammed Aboullaite</dc:creator>
+          <dc:creator>Yukiteru Li</dc:creator>
+          <dc:creator>undefined</dc:creator>
+          <dc:creator>wanqingYuan</dc:creator>
+          <dc:creator>Jade Flute</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>What's Changed
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;add nix flake by @undefined-moe in &amp;lt;a href="https://github.com/eunomia-bpf/eunomia-bpf/pull/261"&amp;gt;https://github.com/eunomia-bpf/eunomia-bpf/pull/261&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+New Contributors
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;@undefined-moe made their first contribution in &amp;lt;a href="https://github.com/eunomia-bpf/eunomia-bpf/pull/261"&amp;gt;https://github.com/eunomia-bpf/eunomia-bpf/pull/261&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Full Changelog&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/eunomia-bpf/eunomia-bpf/compare/v1.0.11...v1.0.12"&amp;gt;https://github.com/eunomia-bpf/eunomia-bpf/compare/v1.0.11...v1.0.12&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435115</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435115</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/eunomia-bpf/eunomia-bpf/tree/v1.0.12</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8410333</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>eunomia-bpf/eunomia-bpf: v1.0.12</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8432991</identifier>
+        <datestamp>2023-10-12T02:27:12Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Hannah Besso</dc:creator>
+          <dc:date>2023-10-11</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This is the repository status at the time of publication.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8432991</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8432991</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/bessoh2/icesat2_sr/tree/v1.0.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8432990</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>bessoh2/icesat2_sr: v1.0.0</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434790</identifier>
+        <datestamp>2023-10-12T14:26:56Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Ashish Akhil Keoliya</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;SPIRIT guidelines checklist&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434790</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434790</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8434759</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>SPIRIT guidelines checklist</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8429824</identifier>
+        <datestamp>2023-10-12T12:46:21Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Tao Fang</dc:creator>
+          <dc:date>2023-10-11</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This dataset contains all the necessary data&amp;nbsp;to reproduce figures in the paper [ &amp;quot;Clade-wise alignment integration improves co-evolutionary signals for protein-protein interaction prediction&amp;quot;](https://www.biorxiv.org/content/10.1101/2023.07.28.550005v1).&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;More details can be found at:&amp;nbsp;&amp;lt;a href="https://github.com/TaoDFang/PPI_Prediction_byCoevolution"&amp;gt;https://github.com/TaoDFang/PPI_Prediction_byCoevolution&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.1101/2023.07.28.550005</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8429824</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Result data for article "Clade-wise alignment integration improves co-evolutionary signals for protein-protein interaction prediction"</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433755</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Stephen M. Powers</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>No description provided.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433755</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433755</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/st3powers/turbsat/tree/reservoirs2</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8384901</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>st3powers/turbsat: reservoirs2</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8162166</identifier>
+        <datestamp>2023-10-12T06:58:35Z</datestamp>
+        <setSpec>user-dryad</setSpec>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Rockwell, Nathan</dc:creator>
+          <dc:creator>Lagarias, J. Clark</dc:creator>
+          <dc:date>2023-10-11</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;The phytochrome superfamily comprises three groups of photoreceptors sharing a conserved GAF (cGMP-specific phosphodiesterases, cyanobacterial adenylate cyclases, and formate hydrogen lyase transcription activator FhlA) domain that uses a covalently attached linear tetrapyrrole (bilin) chromophore to sense light. Knotted red/far-red phytochromes are widespread in both bacteria and eukaryotes, but cyanobacteria also contain knotless red/far-red phytochromes and cyanobacteriochromes (CBCRs). Unlike phytochromes, CBCRs require only the GAF domain for bilin binding, chromophore ligation, and full, reversible photoconversion. CBCRs can sense a wide range of wavelengths (ca. 330-750 nm) and can regulate phototaxis, second messenger metabolism, and optimization of the cyanobacterial light-harvesting apparatus. However, the origin and diversification of CBCRs are not well understood. In the current work, we use the increasing availability of genomes and metagenome-assembled-genomes from early-branching cyanobacteria to identify the earliest branches in CBCR evolution. Our analyses also show that early-branching cyanobacteria contain more recently evolved CBCRs, implicating significant diversification of CBCRs very early in cyanobacterial evolution. Moreover, we show that early-branching CBCRs behave as integrators of light and pH, providing a potential unique function for early CBCRs that could have led to their retention and subsequent diversification. Our results thus provide new insight into the origins of these diverse cyanobacterial photoreceptors.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>&amp;lt;p&amp;gt;All files are flat text files.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Alignments can be opened in text editors or word processors.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Newick-format tree files were examined using FigTree.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;All other data can be examined using spreadsheet/plotting software such as xmgrace, Excel, etc. For this work, data were analyzed and plotted using Kaleidagraph.&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: National Institute of General Medical Sciences&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000057&amp;lt;br&amp;gt;Award Number: 5R35GM139598-02&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: U.S. Department of Energy&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000015&amp;lt;br&amp;gt;Award Number: DE-FG02-09ER16117&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.25338/B8JM11</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8162166</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/dryad/</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Zero v1.0 Universal</dc:rights>
+          <dc:rights>https://creativecommons.org/publicdomain/zero/1.0/legalcode</dc:rights>
+          <dc:subject>phytochrome</dc:subject>
+          <dc:subject>Photosynthesis</dc:subject>
+          <dc:subject>chromatic acclimation</dc:subject>
+          <dc:subject>phycocyanobilin</dc:subject>
+          <dc:subject>phototaxis</dc:subject>
+          <dc:title>Data from: Cyanobacteriochromes from Gloeobacterales provide new insight into the diversification of cyanobacterial photoreceptors</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433386</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Haider, Shozeb</dc:creator>
+          <dc:date>2023-05-24</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;The dataset contains trajectories, structure files, HILLS files and COLVAR files for D179 WT, D179A, D179Q, D179N, D179Y, R164 WT, R164S, R164H&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433386</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433386</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.7966704</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>The Structural Role of N170 in Substrate-assisted Deacylation in KPC-2 β-Lactamase</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:6923133</identifier>
+        <datestamp>2023-10-12T13:25:11Z</datestamp>
+        <setSpec>data-europa-eu</setSpec>
+        <setSpec>openaire_data</setSpec>
+        <setSpec>user-alternative</setSpec>
+        <setSpec>user-eu</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Linzalone, Nunzia</dc:creator>
+          <dc:creator>Donzelli, Gabriele</dc:creator>
+          <dc:creator>Vozzi, Federico</dc:creator>
+          <dc:date>2022-07-28</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;The evaluation of epidemiological evidence was carried out in project ALTERNATIVE by a systematic review of the literature. The project defined the literature search strategy and build a data matrix from the collected evidence. The matrix consists of all the variables collected from each selected evidence and is presented in separate tables. This file&amp;nbsp;presents the original data matrix.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.6923133</dc:identifier>
+          <dc:identifier>oai:zenodo.org:6923133</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/alternative/</dc:relation>
+          <dc:relation>https://zenodo.org/communities/eu/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.6923132</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Data matrix for ALTERNATIVE project deliverable D3.1</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433451</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Zasso, Michaël</dc:creator>
+          <dc:creator>Patiny, Luc</dc:creator>
+          <dc:creator>Miranda, Santiago</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;a href="https://github.com/mljs/fcnnls/compare/v2.1.0...v3.0.0"&amp;gt;3.0.0&amp;lt;/a&amp;gt; (2023-10-09)
+⚠ BREAKING CHANGES
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;main functions return the same type&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;use named exports in functions&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;new output and a few features (&amp;lt;a href="https://github.com/mljs/fcnnls/issues/21"&amp;gt;#21&amp;lt;/a&amp;gt;)&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+Features
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;intercepting at other than zero (&amp;lt;a href="https://github.com/mljs/fcnnls/commit/1ec8a91d2f56790cef072ade17679573db50788c"&amp;gt;1ec8a91&amp;lt;/a&amp;gt;)&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;log some execution information (&amp;lt;a href="https://github.com/mljs/fcnnls/commit/1ec8a91d2f56790cef072ade17679573db50788c"&amp;gt;1ec8a91&amp;lt;/a&amp;gt;)&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;new output and a few features (&amp;lt;a href="https://github.com/mljs/fcnnls/issues/21"&amp;gt;#21&amp;lt;/a&amp;gt;) (&amp;lt;a href="https://github.com/mljs/fcnnls/commit/1ec8a91d2f56790cef072ade17679573db50788c"&amp;gt;1ec8a91&amp;lt;/a&amp;gt;)&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+Bug Fixes
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;citation links (&amp;lt;a href="https://github.com/mljs/fcnnls/commit/66723d967a5a9d1502cea9d69465fdd7f6ab251a"&amp;gt;66723d9&amp;lt;/a&amp;gt;)&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+Documentation
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;add Michael orcid (&amp;lt;a href="https://github.com/mljs/fcnnls/commit/16fb211224659051fe7f45d98a5a383d06a8c1a5"&amp;gt;16fb211&amp;lt;/a&amp;gt;)&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;add orcid (&amp;lt;a href="https://github.com/mljs/fcnnls/commit/45f0c57b24a00dfbeaec752ca9fb62212f7eaba4"&amp;gt;45f0c57&amp;lt;/a&amp;gt;)&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+Code Refactoring
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;main functions return the same type (&amp;lt;a href="https://github.com/mljs/fcnnls/commit/1ec8a91d2f56790cef072ade17679573db50788c"&amp;gt;1ec8a91&amp;lt;/a&amp;gt;)&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;use named exports in functions (&amp;lt;a href="https://github.com/mljs/fcnnls/commit/1ec8a91d2f56790cef072ade17679573db50788c"&amp;gt;1ec8a91&amp;lt;/a&amp;gt;)&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433451</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433451</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/mljs/fcnnls/tree/v3.0.0</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8189402</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>MIT License</dc:rights>
+          <dc:rights>https://opensource.org/licenses/MIT</dc:rights>
+          <dc:subject>FCNNLS</dc:subject>
+          <dc:title>Javascript library for Fast Combinatorial Non-negative Least Squares.</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434314</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Jonas Fuchs</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;FIXES:&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;incorrect requirements in setup.py and requirements.txt&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;bug with plt.colorbar due to a newer version of matplotlib&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434314</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434314</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/jonas-fuchs/virHEAT/tree/v.0.5.2</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.7957312</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>jonas-fuchs/virHEAT: v.0.5.2</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8306015</identifier>
+        <datestamp>2023-10-12T11:47:40Z</datestamp>
+        <setSpec>data-europa-eu</setSpec>
+        <setSpec>openaire_data</setSpec>
+        <setSpec>user-zephyr</setSpec>
+        <setSpec>user-eu</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Venkatraman Kartik</dc:creator>
+          <dc:creator>Andrea Bresciani</dc:creator>
+          <dc:creator>Baris Kale</dc:creator>
+          <dc:creator>Mohanad Elagamy</dc:creator>
+          <dc:creator>Umberto Boatto</dc:creator>
+          <dc:date>2023-08-31</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This repository contains some of the scripts and datasets used for the zEPHYR Complex terrain benchmark&amp;lt;br&amp;gt;
+&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8306015</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8306015</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/zephyr/</dc:relation>
+          <dc:relation>https://zenodo.org/communities/eu/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8306014</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Complex Terrain, Atmospheric Boundary Layer, Statistical Analysis</dc:subject>
+          <dc:title>zEPHYR - Complex Terrain Benchmark</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435519</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Van Geit, Werner</dc:creator>
+          <dc:creator>Gevaert, Michael</dc:creator>
+          <dc:creator>Damart, Tanguy</dc:creator>
+          <dc:creator>Rössert, Christian</dc:creator>
+          <dc:creator>Courcol, Jean-Denis</dc:creator>
+          <dc:creator>Chindemi, Guiseppe</dc:creator>
+          <dc:creator>Jaquier, Aurélien</dc:creator>
+          <dc:creator>Muller, Eilif</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>The Blue Brain Python Optimisation Library (BluePyOpt) is an extensible framework for data-driven model parameter optimisation that wraps and standardises several existing open-source tools. It simplifies the task of creating and sharing these optimisations, and the associated techniques and knowledge. This is achieved by abstracting the optimisation and evaluation tasks into various reusable and flexible discrete elements according to established best-practices. Further, BluePyOpt provides methods for setting up both small- and large-scale optimisations on a variety of platforms, ranging from laptops to Linux clusters and cloud-based compute infrastructures.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435519</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435519</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/BlueBrain/BluePyOpt/tree/1.14.5</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8135890</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>GNU Lesser General Public License v3.0 only</dc:rights>
+          <dc:rights>https://www.gnu.org/licenses/lgpl-3.0-standalone.html</dc:rights>
+          <dc:title>BluePyOpt</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8432989</identifier>
+        <datestamp>2023-10-12T02:27:09Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Anonymous</dc:creator>
+          <dc:date>2023-10-11</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;TRASH&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>This is the anonymized version to support peer review</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8432989</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8432989</dc:identifier>
+          <dc:language>por</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8432955</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>automated assessment</dc:subject>
+          <dc:subject>computer science education</dc:subject>
+          <dc:subject>programming education</dc:subject>
+          <dc:subject>hci</dc:subject>
+          <dc:subject>intellij idea</dc:subject>
+          <dc:title>trash</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433491</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Michael McAuliffe</dc:creator>
+          <dc:creator>Muhammad Rifqi Fatchurrahman</dc:creator>
+          <dc:creator>Feiteng</dc:creator>
+          <dc:creator>GalaxieT</dc:creator>
+          <dc:creator>NTT123</dc:creator>
+          <dc:creator>Amogh Gulati</dc:creator>
+          <dc:creator>Arlie Coles</dc:creator>
+          <dc:creator>Christophe Veaux</dc:creator>
+          <dc:creator>Eray Eren</dc:creator>
+          <dc:creator>Harsh Mishra</dc:creator>
+          <dc:creator>Josef Fruehwald</dc:creator>
+          <dc:creator>Paweł Potrykus</dc:creator>
+          <dc:creator>Steven Jung</dc:creator>
+          <dc:creator>Taras Sereda</dc:creator>
+          <dc:creator>Thomas Mestrou</dc:creator>
+          <dc:creator>michaelasocolof</dc:creator>
+          <dc:creator>vannawillerton</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>Command line utility for forced alignment using Kaldi</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433491</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433491</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner/tree/v3.0.0a6</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.595959</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>MontrealCorpusTools/Montreal-Forced-Aligner: Version 3.0.0 alpha 6</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8303282</identifier>
+        <datestamp>2023-10-12T08:01:36Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Putri, Givanna</dc:creator>
+          <dc:creator>King, Hamish</dc:creator>
+          <dc:creator>Naik, Shalin</dc:creator>
+          <dc:creator>Phipson, Belinda</dc:creator>
+          <dc:creator>Teh, Charis</dc:creator>
+          <dc:creator>Horton, Miles</dc:creator>
+          <dc:creator>Bandala-Sanchez, Esther</dc:creator>
+          <dc:creator>Zalcenstein, Daniela</dc:creator>
+          <dc:creator>Bowden, Rory</dc:creator>
+          <dc:creator>Casey, Anttila</dc:creator>
+          <dc:creator>Hickey, Peter</dc:creator>
+          <dc:creator>Merino, Delphine</dc:creator>
+          <dc:creator>Vassiliadis, Dane</dc:creator>
+          <dc:creator>Tuong, Kelvin</dc:creator>
+          <dc:date>2023-08-30</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Dataset for the 2023 ASI OzSingleCell System Immunology hackathon.&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;The hackathon aims to bring together experimental (wet-lab) and computational (dry-lab) scientists working in the field of clonal biology, including those working with single-cell technologies like lentiviral barcoding, BCR/TCR clonotyping, and mitochondrial lineage tracing. Others from disparate fields such as UX/UI engineers, AI/ML, deep learning, graph neural networks, computer vision or image preprocessing, causal inference are also encouraged to attend. Data challenges may involve developing new methods for intra-/inter-clonal gene expression signatures, data architecture of clonotype information, or data visualisation.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;More information is available on our website:&amp;nbsp;&amp;lt;a href="https://2023-asi-ozsinglecell-hackathon.github.io/system-immunology-hackathon/"&amp;gt;https://2023-asi-ozsinglecell-hackathon.github.io/system-immunology-hackathon/&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8303282</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8303282</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8303281</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>2023 ASI OzSingleCell System Immunology Hackathon Dataset</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8406759</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Chenghao Jiang</dc:creator>
+          <dc:creator>Zhiwei Li</dc:creator>
+          <dc:creator>Feng Bao</dc:creator>
+          <dc:creator>Jian Zhang</dc:creator>
+          <dc:creator>Tianyao Hao</dc:creator>
+          <dc:creator>Yufeng Deng</dc:creator>
+          <dc:creator>Ya Xu</dc:creator>
+          <dc:creator>Song Huang</dc:creator>
+          <dc:date>2023-08-29</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;The detailed shallow shear wave velocity model has a format of &amp;quot;longitude (deg), latitude (deg), depth (km),&amp;nbsp; Vs (km/s)&amp;quot;.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8406759</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8406759</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8294140</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Dataset of CCFs and 3D Vs model beneath the Tangshan Fault zone</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433823</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Tiange Fang</dc:creator>
+          <dc:creator>Jiaqi Fu</dc:creator>
+          <dc:creator>Yutong Gao</dc:creator>
+          <dc:creator>Ainan Song</dc:creator>
+          <dc:creator>Yanjie Zhang</dc:creator>
+          <dc:creator>Qijun Zhang</dc:creator>
+          <dc:creator>Lin Wu</dc:creator>
+          <dc:creator>Jianfei Peng</dc:creator>
+          <dc:creator>Ting Wang</dc:creator>
+          <dc:creator>Hongjun Mao</dc:creator>
+          <dc:date>2023-10-07</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;The data are the species&amp;nbsp;concentrations,&amp;nbsp;traffic information&amp;nbsp;during&amp;nbsp;the sampling periods in WJL tunnel, and the estimated function of E&amp;lt;sub&amp;gt;N&amp;lt;/sub&amp;gt; curve under vehicle electrification.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433823</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433823</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433822</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Real-world vehicular source indicators for exhaust and non-exhaust contribution to PM2.5 during peak and off-peak hours using tunnel measurement</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435431</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>van Werkhoven, Ben</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This is a beta release for early access to the new features. Not intended for production use.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;This version contains several bugfixes:&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Fix snap_to_nearest on non-numeric parameters by @stijnh in &amp;lt;a href="https://github.com/KernelTuner/kernel_tuner/pull/221"&amp;gt;https://github.com/KernelTuner/kernel_tuner/pull/221&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Fixed an issue where some restrictions would not be recognized by the old &amp;lt;code&amp;gt;check_restrictions&amp;lt;/code&amp;gt; function.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Fixed an issue where &amp;lt;code&amp;gt;bayes_opt&amp;lt;/code&amp;gt; would not handle pruned parameters correctly. &amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Full Changelog&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/KernelTuner/kernel_tuner/compare/1.0.0b2...1.0.0b3"&amp;gt;https://github.com/KernelTuner/kernel_tuner/compare/1.0.0b2...1.0.0b3&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435431</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435431</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/KernelTuner/kernel_tuner/tree/1.0.0b3</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.1220113</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Apache License 2.0</dc:rights>
+          <dc:rights>http://www.apache.org/licenses/LICENSE-2.0</dc:rights>
+          <dc:subject>GPU Computing</dc:subject>
+          <dc:subject>Auto-Tuning</dc:subject>
+          <dc:subject>Performance Optimization</dc:subject>
+          <dc:subject>OpenCL</dc:subject>
+          <dc:subject>CUDA</dc:subject>
+          <dc:title>Kernel Tuner</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435664</identifier>
+        <datestamp>2023-10-12T14:26:59Z</datestamp>
+        <setSpec>software</setSpec>
+        <setSpec>user-scip-optimization-suite</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Stefan Vigerske</dc:creator>
+          <dc:creator>Marc Pfetsch</dc:creator>
+          <dc:creator>Gregor Hendel</dc:creator>
+          <dc:creator>gerald-gamrath</dc:creator>
+          <dc:creator>Daniel Rehfeldt</dc:creator>
+          <dc:creator>jakobwitzig</dc:creator>
+          <dc:creator>micwinx</dc:creator>
+          <dc:creator>tobiasachterberg</dc:creator>
+          <dc:creator>Franziska Schlösser</dc:creator>
+          <dc:creator>Ambros Gleixner</dc:creator>
+          <dc:creator>fserra</dc:creator>
+          <dc:creator>bzfberth</dc:creator>
+          <dc:creator>Matthias Miltenberger</dc:creator>
+          <dc:creator>scip-ci</dc:creator>
+          <dc:creator>Leona Gottwald</dc:creator>
+          <dc:creator>Jasper van Doornmalen</dc:creator>
+          <dc:creator>khalbig</dc:creator>
+          <dc:creator>fischer-gsc</dc:creator>
+          <dc:creator>DominikKamp</dc:creator>
+          <dc:creator>GioniMexi</dc:creator>
+          <dc:creator>Alexander Hoen</dc:creator>
+          <dc:creator>Pierre Le Bodic</dc:creator>
+          <dc:creator>dieter-weninger</dc:creator>
+          <dc:creator>Mathieu Besançon</dc:creator>
+          <dc:creator>Robert Schwarz</dc:creator>
+          <dc:creator>schubertcs</dc:creator>
+          <dc:creator>Suresh Bolusani</dc:creator>
+          <dc:creator>dominiqs81</dc:creator>
+          <dc:creator>i4h</dc:creator>
+          <dc:creator>CGraczyk</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This includes precompiled packages for different operating systems of the SCIP Optimization Suite that includes SCIP 8.0.4.
+See &amp;lt;a href="https://scipopt.org/index.php#download"&amp;gt;here&amp;lt;/a&amp;gt; for more information.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435664</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435664</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/scipopt/scip/tree/v804</dc:relation>
+          <dc:relation>https://zenodo.org/communities/scip-optimization-suite/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.6414875</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>scipopt/scip: v8.0.4</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8421582</identifier>
+        <datestamp>2023-10-12T10:13:36Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Rode, Julian</dc:creator>
+          <dc:creator>Novak, Maja</dc:creator>
+          <dc:creator>Friedrich, Benjamin M.</dc:creator>
+          <dc:date>2023-10-09</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This repository contains python code and simulation data files for a preprint entitled &amp;ldquo;Chemotactic agents combining spatial and temporal gradient-sensing boost spatial comparison if they are large, slow, and less persistent&amp;rdquo; by Julian Rode, Maja Novak, Benjamin M. Friedrich.&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;The code in this repository was developed by Julian Rode based on an earlier version by Andrea Auconi in the research group of Benjamin M. Friedrich at TU Dresden, Dresden, Germany.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;The python package &amp;lsquo;pyegotaxis&amp;rsquo; contained in &amp;rsquo;pyegotaxis-0.1.zip&amp;rsquo; is a snapshot (tag 0.1) of the git repository used for all simulations and data analysis in the preprint, available also here:&amp;lt;br&amp;gt;
+&amp;lt;a href="https://github.com/rodjul42/pyegotaxis"&amp;gt;https://github.com/rodjul42/pyegotaxis&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;The file &amp;lsquo;readme.MD&amp;rsquo; in &amp;lsquo;pyegotaxis-0.1.zip&amp;rsquo; includes instructions for installation and a minimal example.&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;The jupyter notebooks contained in notebooks.zip recreate figures 2, 3, 4, 5 of the preprint, as well as the Supplementary Movies S1, S2, S3, S4, S5, using the data files.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Data files needed to recreate figures:&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;table&amp;gt;
+	&amp;lt;tbody&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;10008_0.0.npz&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig S3&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;example for SC vs TC infotaxis&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;2222_0.0.npz&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig S3&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;example for SC vs TC maximum likelihood&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;Drotlam_kernel_large_sum2.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig S4&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;Infotaxis motility noise larger domain&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;expdata.hdf&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig 5&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;SC vs TC data from experiments&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;expdata_trajectories.npz&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig 5&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;Trajectories from experiments&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;infoD0_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig 2 and S1&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;Infotaxis no motility noise&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;infoDrot_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig 3 and S2&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;Infotaxis motility noise&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;infoINFO_small_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig 4&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;Infotaxis SC vs TC&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;infoRoblam_small_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig S6&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;Infotaxis robustness sensing noise&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;maxLD0_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig 2 and S1&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;Maximum likelihood no motility noise&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;maxLDrot_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig 3 and S2&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;Maximum likelihood motility noise&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;maxLINFO_small_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig 4&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;Maximum likelihood SC vs TC&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;maxLRoblam_small_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig S6&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;Maximum likelihood robustness sensing noise&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;mDrotinfo_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig S7&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;infotaxis robustness motility noise&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;mDrotmaxL_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig S7&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;Maximum likelihood robustness motility noise&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;spaceD_lT_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig S5&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;infotaxis smaller space discretization and normal target size&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;spaceD_O_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig S5&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;infotaxis normal space discretization and normal target size&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+		&amp;lt;tr&amp;gt;
+			&amp;lt;td&amp;gt;spaceD_sum.fea&amp;lt;/td&amp;gt;
+			&amp;lt;td&amp;gt;
+			&amp;lt;p&amp;gt;Needed for Fig S5&amp;lt;/p&amp;gt;
+
+			&amp;lt;p&amp;gt;infotaxis smaller space discretization and smaller target size&amp;lt;/p&amp;gt;
+			&amp;lt;/td&amp;gt;
+		&amp;lt;/tr&amp;gt;
+	&amp;lt;/tbody&amp;gt;
+&amp;lt;/table&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8421582</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8421582</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8421581</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Code and simulation data for model of ideal chemotactic agent combining spatial and temporal gradient-sensing</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433170</identifier>
+        <datestamp>2023-10-12T02:27:14Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Ong, Shyue Ping</dc:creator>
+          <dc:creator>Richards, William Davidson</dc:creator>
+          <dc:creator>Jain, Anubhav</dc:creator>
+          <dc:creator>Hautier, Geoffroy</dc:creator>
+          <dc:creator>Kocher, Michael</dc:creator>
+          <dc:creator>Cholia, Shreyas</dc:creator>
+          <dc:creator>Gunter, Dan</dc:creator>
+          <dc:creator>Chevrier, Vincent L.</dc:creator>
+          <dc:creator>Persson, Kristin A.</dc:creator>
+          <dc:creator>Ceder, Gerbrand</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>🐛 Bug Fixes
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Fix outdated &amp;lt;code&amp;gt;setup.py&amp;lt;/code&amp;gt; &amp;lt;code&amp;gt;find_namespace_packages&amp;lt;/code&amp;gt; and add &amp;lt;code&amp;gt;test_egg_sources_txt_is_complete&amp;lt;/code&amp;gt; by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3374"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3374&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;code&amp;gt;release.yml&amp;lt;/code&amp;gt; add option to publish to TestPyPI by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3375"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3375&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Fix wrong unit=eV in &amp;lt;code&amp;gt;get_band_(skewness|kurtosis)&amp;lt;/code&amp;gt; doc string by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3383"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3383&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Further updating POTCAR validation / identification by @esoteric-ephemera in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3392"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3392&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;code&amp;gt;MatPESStaticSet.yaml&amp;lt;/code&amp;gt; set &amp;lt;code&amp;gt;LMAXMIX: 6&amp;lt;/code&amp;gt; by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3400"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3400&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Fix type annotations in phonon/ and lammps/ by @ab5424 in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3401"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3401&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Fix &amp;lt;code&amp;gt;OBAlign(includeH=False, symmetry=False)&amp;lt;/code&amp;gt; can't take keywords by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3403"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3403&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+🛠 Enhancements
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;New class to handle &amp;lt;code&amp;gt;NcICOBILIST.lobster&amp;lt;/code&amp;gt; files by @QuantumChemist in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/2878"&amp;gt;https://github.com/materialsproject/pymatgen/pull/2878&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Add &amp;lt;code&amp;gt;inplace: bool=True&amp;lt;/code&amp;gt; arg to &amp;lt;code&amp;gt;Structure.apply_strain()&amp;lt;/code&amp;gt; by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3376"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3376&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Add &amp;lt;code&amp;gt;Structure.to_(conventional|primitive|cell)&amp;lt;/code&amp;gt; methods by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3384"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3384&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Add &amp;lt;code&amp;gt;SiteCollection.to_ase_atoms()&amp;lt;/code&amp;gt; by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3389"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3389&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Add &amp;lt;code&amp;gt;mode: Literal["w", "a", "wt", "at"] = "w"&amp;lt;/code&amp;gt; keyword to &amp;lt;code&amp;gt;CifWriter.write_file()&amp;lt;/code&amp;gt; by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3399"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3399&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+📖 Documentation
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Add &amp;lt;code&amp;gt;docs/fetch_pmg_contributors.py&amp;lt;/code&amp;gt; script by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3387"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3387&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+🧹 House-Keeping
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Fix ruff &amp;lt;code&amp;gt;FURB&amp;lt;/code&amp;gt; violations by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3382"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3382&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Remove deprecated module &amp;lt;code&amp;gt;pymatgen/util/convergence.py&amp;lt;/code&amp;gt; by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3388"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3388&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Remove &amp;lt;code&amp;gt;pylint: disable&amp;lt;/code&amp;gt; comments by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3390"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3390&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Fix &amp;lt;code&amp;gt;ruff&amp;lt;/code&amp;gt; &amp;lt;code&amp;gt;N806&amp;lt;/code&amp;gt; by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3394"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3394&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+🧪 Tests
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Update &amp;lt;code&amp;gt;incar_parameters.json&amp;lt;/code&amp;gt; to allow &amp;lt;code&amp;gt;ISIF=8&amp;lt;/code&amp;gt; by @matthewkuner in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3381"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3381&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Add &amp;lt;code&amp;gt;test_potcar_summary_stats()&amp;lt;/code&amp;gt; by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3395"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3395&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Mirror atomate2 fix and improve &amp;lt;code&amp;gt;MPScanRelaxSet.test_kspacing&amp;lt;/code&amp;gt; edge case coverage by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3396"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3396&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+💥 Breaking Changes
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Breaking: snake_case &amp;lt;code&amp;gt;FiestaInput&amp;lt;/code&amp;gt; keywords and class attributes by @janosh in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3386"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3386&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Ion: default hydrates=False in reduced_formula by @rkingsbury in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3350"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3350&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+🏷️ Type Hints
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Add type annotations to io/lammps by @ab5424 in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3379"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3379&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Add type annotations to phonon by @ab5424 in &amp;lt;a href="https://github.com/materialsproject/pymatgen/pull/3393"&amp;gt;https://github.com/materialsproject/pymatgen/pull/3393&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Full Changelog&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/materialsproject/pymatgen/compare/v2023.10.4...v2023.10.11"&amp;gt;https://github.com/materialsproject/pymatgen/compare/v2023.10.4...v2023.10.11&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>If you use pymatgen in your research, please consider citing the following:
+
+In addition, some of pymatgen's functionality is based on scientific advances
+/ principles developed by the computational materials scientists in our team.
+Please refer to pymatgen's docs at http://pymatgen.org on how to cite them.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433170</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433170</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/materialsproject/pymatgen/tree/v2023.10.11</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.592220</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>Python Materials Genomics (pymatgen): A robust, open-source python library for materials analysis</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434958</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Møller, Andreas</dc:creator>
+          <dc:creator>Madsen, Jesper</dc:creator>
+          <dc:date>2023-08-29</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Datasets used for benchmarking of JOINTLY with associated labels, intermediary results and final results. Version 2 holds the datasets used in the final manuscript.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434958</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434958</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8298156</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Datasets used for benchmarking of JOINTLY.</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435543</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>data-europa-eu</setSpec>
+        <setSpec>openaire_data</setSpec>
+        <setSpec>user-eu</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Jiménez Rios, Alejandro</dc:creator>
+          <dc:creator>Plevris, Vagelis</dc:creator>
+          <dc:creator>Nogal, Maria</dc:creator>
+          <dc:creator>Admiraal, Wilhelm Friedrich</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This database contains all the&amp;nbsp;bibliographic&amp;nbsp;information found after applying the Search Strategy used for the&amp;nbsp;SoTL in Civil and Structural Engineering Systematic Review.&amp;nbsp;The following electronic databases were&amp;nbsp;searched:&amp;lt;/p&amp;gt;
+
+&amp;lt;ul&amp;gt;
+	&amp;lt;li&amp;gt;Scopus.&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Web of Science.&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;OsloMet Library.&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Google Scholar (no bibliographic information is presented since this database does not allow to download such data).&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+
+&amp;lt;p&amp;gt;A total of 84 records were found in Scopus, 43 in&amp;nbsp;Web of Science, and&amp;nbsp;55 in OsloMet Library. The search was conducted on September 1, 2023.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;The information is presented in .ris, .bib, and .csv format.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>This project has received funding from the European Union's Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie grant agreement No 101066739.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435543</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435543</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/eu/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.7951039</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Systematic Review</dc:subject>
+          <dc:subject>Scholarship of Teaching and Learning</dc:subject>
+          <dc:subject>Civil Engineering</dc:subject>
+          <dc:subject>Structural Engineering</dc:subject>
+          <dc:title>Bibliographic Data from the SoTL in Civil and Structural Engineering Systematic Review</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <resumptionToken expirationDate="2026-12-25T16:56:14Z" cursor="50" completeListSize="322">.eJxdjs1u4jAAhN_F19IqdkK04dYfYmqIWSJiO75Ujh1IsAMRBBKo-u7Ltqfd0Wjm8mk0n-BUlgZMvKcwjILID8dj-GsMEYpGoFXbEkz8EbC9Om5PYPIJNsdDAyYAech_hN4jRGvPm3z74TvBCJz3Xe3-ZWD4H9OUnTKqU7-P5aYe7vBB1R9Gg68ROOnjwbmP-v4JxNidczRAidkmR9HZYBaYOIKGO_u2j6EUZMxw5QorncH08DxIXryR2iCCmZsGilWBssMlF-SSxdR__iukXsJFwFPLqjKDLkdpxmyEsz2hGgXdUiTDKpUrhSrBvGq-ZnSei62Xc9alWRvmwv3s3Bjfi3e-tu69wMNrYttMYThXfhwnU7qgO-3LQd4UJDPjt2rJ4mqFTK8wvXEh50tM05-dC-3TjOtd3qezrOd2yDSGifKYJxHc0GlLTD99WcxaVzSRLa6w1_deCGILQe7_o6ucJZ1u2K7widVXeJWcXnSz6sxOn5PXoAdffwCD4pgB.ay6ftg.WZ55J4JTCnZ3Krbvguc29NKtlEw</resumptionToken>
+  </ListRecords>
+</OAI-PMH>

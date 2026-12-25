@@ -1,0 +1,1555 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-stylesheet type="text/xsl" href="/static/oai2.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-12-25T16:54:13Z</responseDate>
+  <request verb="ListRecords" from="2023-10-12T00:00:00Z" until="2023-10-12T16:00:00Z" metadataPrefix="oai_dc">https://zenodo.org/oai2d</request>
+  <ListRecords>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435696</identifier>
+        <datestamp>2023-10-12T14:26:07Z</datestamp>
+        <setSpec>user-pyhep2023</setSpec>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Matteo Marchegiani</dc:creator>
+          <dc:date>2023-10-10</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;A configuration layer for the analysis of CMS data in the NanoAOD format is presented. The framework is based on the columnar analysis of proton-proton collision events with the Coffea Python package and it focuses on configurability and reproducibility of analysis tasks.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;All the operations needed to extract the relevant information from events are performed by a Coffea processor object that takes the NanoAOD events as input and returns a set of output histograms or arrays.&amp;lt;br&amp;gt;
+PocketCoffea defines a configuration scheme to specify all the parameters and settings of the processor: the datasets definition, object and event selections, Monte Carlo weights, systematic uncertainties and the output histograms characteristics. The configuration layer is user friendly and speeds up the setup of many common analysis tasks.&amp;lt;br&amp;gt;
+A structured processor performing operations that are common among CMS analyses is defined and can be customized with derived processor classes, allowing code sharing between different analyses workflows in a hierarchical structure.&amp;lt;br&amp;gt;
+With its configurable structure, PocketCoffea is a suitable tool to perform any CMS analysis in a highly reproducible, computational efficient and user-friendly way.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435696</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435696</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/pyhep2023/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435695</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>PyHEP 2023 Workshop, 9-12 October 2023</dc:source>
+          <dc:title>PocketCoffea: a configuration layer for CMS analyses with Coffea</dc:title>
+          <dc:type>info:eu-repo/semantics/lecture</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435639</identifier>
+        <datestamp>2023-10-12T15:06:49Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Gabriele Fedele</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;areti_market_flexibility_TSO_requestes&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;areti_market_flexibility_DSO_requestes&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;areti_market_flexibility_Aggregator_bids&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;areti_market_flexibility_settlement&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;areti_market_flexibility_outcomes&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;- TSO flexibility requests:&amp;lt;/p&amp;gt;
+
+&amp;lt;ul&amp;gt;
+	&amp;lt;li&amp;gt;Starting Time&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Duration&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Market Type&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Market Session&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Flexibility Service Type&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Volumes&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Grid Area&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+
+&amp;lt;p&amp;gt;- DSO flexibility requests:&amp;lt;/p&amp;gt;
+
+&amp;lt;ul&amp;gt;
+	&amp;lt;li&amp;gt;Starting Time&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Duration&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Market Type&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Market Session&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Flexibility Service Type&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Volumes, Grid Area&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+
+&amp;lt;p&amp;gt;- Aggregator bids:&amp;lt;/p&amp;gt;
+
+&amp;lt;ul&amp;gt;
+	&amp;lt;li&amp;gt;Starting Time&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Duration&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Market Type&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Market Session&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Flexibility Service Type&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Volumes&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;PoDs List&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+
+&amp;lt;p&amp;gt;- Settlement data:&amp;lt;/p&amp;gt;
+
+&amp;lt;ul&amp;gt;
+	&amp;lt;li&amp;gt;Pod&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Requested Active Power&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Measured Active Power&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Requested Reactive Power&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Measured Reactive Power&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+
+&amp;lt;p&amp;gt;- Market Outcomes:&amp;lt;/p&amp;gt;
+
+&amp;lt;ul&amp;gt;
+	&amp;lt;li&amp;gt;Market Outcome Id&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Market Type&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Market Session&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;Flexibility Service Type&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+
+&amp;lt;p&amp;gt;Other than TSO flexibility requests, to test the demo, other data could be simulated. In this case, it will be indicated in the metadata documentation.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;(Useful link to consult Italian UC:&amp;nbsp;&amp;lt;a href="https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsmart-grid-use-cases.github.io%2Fdocs%2Fusecases%2Fplatone%2Fuc-it-1-voltage-management%2F&amp;amp;data=04%7C01%7Cfabio.bastianelli%40mail-bip.com%7C0bb5a42aac0c49cb876708d9f2c89510%7Cbb1a63ebeb09471aa00537b07792a5b5%7C0%7C0%7C637807765572787908%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000&amp;amp;sdata=ptAsS52VBberHmZqIzYEXZs1PQrXQ6TDz6mNK%2FNWnk0%3D&amp;amp;reserved=0"&amp;gt;https://smart-grid-use-cases.github.io/docs/usecases/platone/uc-it-1-voltage-management/&amp;lt;/a&amp;gt;;&amp;nbsp;&amp;lt;a href="https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsmart-grid-use-cases.github.io%2Fdocs%2Fusecases%2Fplatone%2Fuc-it-2-congestion-management%2F&amp;amp;data=04%7C01%7Cfabio.bastianelli%40mail-bip.com%7C0bb5a42aac0c49cb876708d9f2c89510%7Cbb1a63ebeb09471aa00537b07792a5b5%7C0%7C0%7C637807765572787908%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000&amp;amp;sdata=xWNOqSeS5JxDoBEWZ4aB63gLmsnTA8YGGfCOoLjo1eo%3D&amp;amp;reserved=0"&amp;gt;https://smart-grid-use-cases.github.io/docs/usecases/platone/uc-it-2-congestion-management/&amp;lt;/a&amp;gt;,&amp;nbsp;&amp;lt;a href="https://platone-h2020.eu/data/deliverables/864300_M12_D1.1.pdf"&amp;gt;https://platone-h2020.eu/data/deliverables/864300_M12_D1.1.pdf&amp;lt;/a&amp;gt;)&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435639</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435639</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435638</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Flexibility  services</dc:subject>
+          <dc:subject>DSO</dc:subject>
+          <dc:title>H2020 Platone Italian Demonstrator Use Case 1-2 Market 1st quarter 2022</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433301</identifier>
+        <datestamp>2023-10-12T02:36:57Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Lin, Sam</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Data and R code for reproducing the results presented in &amp;#39;in &amp;ldquo;A new method for quantifying flake scar organisation on cores using orientation statistics&amp;rdquo; by Lin et al.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433301</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433301</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433300</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Archaeology</dc:subject>
+          <dc:subject>Stone tools</dc:subject>
+          <dc:subject>3D modeling</dc:subject>
+          <dc:subject>Orientation analysis</dc:subject>
+          <dc:title>A new method for quantifying flake scar organisation on cores using orientation statistics</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433767</identifier>
+        <datestamp>2023-10-12T07:23:10Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Li, Yunxiao</dc:creator>
+          <dc:creator>Barton, John</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This dataset contains data&amp;nbsp;that accompany the GitHub repository&amp;nbsp;bartonlab/paper-covariance-estimation. The GitHub repository contains code and scripts for reproducing results described in the manuscript &amp;quot;Correlated allele frequency changes reveal clonal structure and selection in temporal genetic data.&amp;quot; See the GitHub repository for details on the interpretation and analysis of this data.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433767</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433767</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433766</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Data accompanying the GitHub repository bartonlab/paper-clonal-dynamics</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434414</identifier>
+        <datestamp>2023-10-12T09:38:57Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Textor, Johannes</dc:creator>
+          <dc:creator>Buytenhuijs, Franka</dc:creator>
+          <dc:creator>Rogers, Dakota</dc:creator>
+          <dc:creator>Mallet Gauthier, Ève</dc:creator>
+          <dc:creator>Sultan, Shabaz</dc:creator>
+          <dc:creator>Wortel, Inge M. N.</dc:creator>
+          <dc:creator>Kalies, Kathrin</dc:creator>
+          <dc:creator>Fähnrich, Anke</dc:creator>
+          <dc:creator>Pagel, René</dc:creator>
+          <dc:creator>Melichar, Heather J.</dc:creator>
+          <dc:creator>Westermann, Jürgen</dc:creator>
+          <dc:creator>Mandl, Judith N.</dc:creator>
+          <dc:date>2023-10-11</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This repository contains code for generating the figures in the paper:&amp;nbsp;&amp;lt;em&amp;gt;Machine learning analysis of the T cell receptor repertoire identifies sequence features that predict self-reactivity.&amp;nbsp;&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434414</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434414</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8434413</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Figure generation TCR self-reactivity</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433354</identifier>
+        <datestamp>2023-10-12T03:06:13Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Samuel Goldman</dc:creator>
+          <dc:date>2023-10-11</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Training dataset&amp;nbsp;and pretrained models on public data for SCARF and ICEBERG mass spectra prediction models.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433354</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433354</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433353</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>MS Pred: Forward mass spectrum prediction models (molecule-to-spectrum)</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8436014</identifier>
+        <datestamp>2023-10-12T15:47:58Z</datestamp>
+        <setSpec>user-dryad</setSpec>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Trout Fryxell, R.</dc:creator>
+          <dc:creator>Chavez-Lindell, T.</dc:creator>
+          <dc:creator>Butler, R.</dc:creator>
+          <dc:creator>Odoi, A.</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Since the 2017 discovery of established populations of the Asian longhorned tick, (&amp;lt;em&amp;gt;Haemaphysalis longicornis &amp;lt;/em&amp;gt;Neumann) in the United States, populations continue to be detected in new areas. For this exotic and invasive species, capable of transmitting a diverse repertoire of pathogens and blood-feeding on a variety of host species, there remains a lack of targeted information on how to best prepare for this tick and understand when and where it occurs. To fill this gap, we conducted two years of weekly tick surveillance at four farms in Tennessee (three &amp;lt;em&amp;gt;H. longicornis&amp;lt;/em&amp;gt;-infested and one without) to identify environmental factors associated with each questing life stage, to investigate predictors of abundance, and to determine the likelihood of not collecting ticks at different life stages. A total of 46,770 ticks were collected, of which 12,607 &amp;lt;em&amp;gt;H. longicornis&amp;lt;/em&amp;gt; and five other tick species were identified. Overall, abundance of &amp;lt;em&amp;gt;H. longicornis &amp;lt;/em&amp;gt;was associated with spring and summer seasons, forested environments, relative humidity and barometric pressure, sunny conditions, and in relation with other tick species. The likelihood of not collecting &amp;lt;em&amp;gt;H. longicornis&amp;lt;/em&amp;gt; was associated with day length and barometric pressure. Additional associations for different life stages were also identified and included other tick species, climatic variables, and environmental conditions. Here, we demonstrated that environmental variables can be useful to predict the presence of questing &amp;lt;em&amp;gt;H. longicornis&amp;lt;/em&amp;gt; and provide ideas on how to use this information to develop a surveillance plan for different southeastern areas with and without infestations.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>&amp;lt;p&amp;gt;Funding provided by: Foundation for Food and Agriculture Research&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/100011929&amp;lt;br&amp;gt;Award Number: ROAR-0000000026&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5061/dryad.9w0vt4bnc</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8436014</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/dryad/</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Zero v1.0 Universal</dc:rights>
+          <dc:rights>https://creativecommons.org/publicdomain/zero/1.0/legalcode</dc:rights>
+          <dc:subject>tick</dc:subject>
+          <dc:subject>surveillance</dc:subject>
+          <dc:subject>Epidemiology</dc:subject>
+          <dc:subject>Haemphysalis longicornis</dc:subject>
+          <dc:title>Environmental variables serve as predictors of the exotic and invasive Asian longhorned tick (Haemaphysalis longicornis Neumann): an approach for targeted tick surveillance</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434592</identifier>
+        <datestamp>2023-10-12T09:53:07Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Juliette Grosset</dc:creator>
+          <dc:creator>Stéphane Mazzotti</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This code uses the gFlex code (Wickert, 2016) which solves the flexure equations in 3D, here from an analytical solution. The elastic thickness is therefore constant. Was implemented:&amp;lt;/p&amp;gt;
+
+&amp;lt;ul&amp;gt;
+	&amp;lt;li&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; Reading a grid representing a spatially variable load&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; Viscous lithospheric relaxation (see Turcotte and Schubert)&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; Calculations of strain and stress tensors at any point&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;</dc:description>
+          <dc:description>This code has been provided "as is", for reproducibility purposes (Solid Earth, "Glacial-isostatic-adjustment strain rate–stress paradox in the Western Alps and impact on active faults and seismicity"). Please note that we do not provide guarantees about the model's validity for any other use.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434592</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434592</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8434591</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Software gFlex_load_SE for Glacial Isostatic Adjustment impact on Western Alps</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:6645396</identifier>
+        <datestamp>2023-10-12T05:34:03Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Thronsen, Elisabeth</dc:creator>
+          <dc:creator>Bergh, Tina</dc:creator>
+          <dc:creator>Thorsen, T. I.</dc:creator>
+          <dc:creator>Christensen, E. F.</dc:creator>
+          <dc:creator>Frafjord, J.</dc:creator>
+          <dc:date>2022-06-15</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Data needed to reproduce the results&amp;nbsp;in&amp;nbsp; &amp;quot;Scanning precession electron diffraction data analysis approaches for phase mapping of precipitates in aluminium alloys&amp;quot; published in Ultramicroscopy. The codes and notebooks can be found at&amp;nbsp;10.5281/zenodo.8321258.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.6645396</dc:identifier>
+          <dc:identifier>oai:zenodo.org:6645396</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8321258</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.6645395</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Transmission electron microscopy</dc:subject>
+          <dc:subject>Machine learning</dc:subject>
+          <dc:subject>Template matching</dc:subject>
+          <dc:subject>4D-STEM</dc:subject>
+          <dc:title>Dataset for "Scanning precession electron diffraction data analysis approaches for phase mapping of precipitates in aluminium alloys"</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433329</identifier>
+        <datestamp>2023-10-12T02:48:38Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Santos Jeanjacque, Evangelina Sonia</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;The Galibi Kali&amp;#39;na people are found all along the Caribbean coast, from Venezuela to Brazil. The Galibi Kali&amp;#39;na of Oiapoque migrated to Brazil in the 1950s. Today it is a population of approximately 93 individuals, part of whom live in the village S&amp;atilde;o Jos&amp;eacute; dos Galibis, Galibi Indian Land, municipality of Oiapoque, Amap&amp;aacute; state, and part of whom are scattered throughout the north and northeast of Brazil. Of this total, approximately 15 individuals speak the Kali&amp;#39;na Telewuy language belonging to the Karib linguistic family. The third generation has Portuguese as their mother tongue. The objective of this work is to present the initial results of the extension project &amp;quot;Kali&amp;#39;na in School: a collaborative construction of teaching materials in the Kali&amp;#39;na language,&amp;quot; developed by professors from the Indigenous Intercultural Education Program at the Federal University of Amap&amp;aacute; - UNIFAP, in partnership with the Kali&amp;#39;na community. The project promoted training in methods and techniques of Linguistic Documentation of Kali&amp;#39;na; young people from training workshops in handling equipment for audio and video; training in transcription and translation software (Moore et al., 2016; Santos &amp;amp; Silva, 2020; Campetela et al, 2017). We managed to document in audio and video narratives in Kali&amp;#39;n&amp;atilde; language, some are transcribed and translated into Portuguese. We intend to present the effects produced by this revitalization initiative, based on a collaborative work, and how the Kali&amp;#39;na youth, after this action, are reacting to resume and strengthen the Kali&amp;#39;na Telewuyu language.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433329</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433329</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433328</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 1.0 Generic</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/1.0/legalcode</dc:rights>
+          <dc:subject>Kali'na telewuyu. Language documentation. Indigenous language.</dc:subject>
+          <dc:title>THE REVIVAL OF THE KALI'NA TELEWUYU LANGUAGE</dc:title>
+          <dc:type>info:eu-repo/semantics/preprint</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435744</identifier>
+        <datestamp>2023-10-12T14:39:12Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Julve, Joaquin</dc:creator>
+          <dc:creator>Barbot, Sylvain</dc:creator>
+          <dc:creator>Moreno, Marcos</dc:creator>
+          <dc:creator>Tassara, Andrés</dc:creator>
+          <dc:creator>Araya, Rodolfo</dc:creator>
+          <dc:creator>Catalán, Nicole</dc:creator>
+          <dc:creator>Crempien, Jorge</dc:creator>
+          <dc:creator>Becerra-Carreño, Valeria</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Data related with the publication of &amp;quot;Recurrence Time and Size of Chilean Earthquakes Influenced by Geological Structure&amp;quot;. Temperature model files are uploaded as .h5 .xdmf and .csv to visualize in paraview or your preferred software. The coseismic slip inversion for the Valdivia earthquake files are in .dat extension, please note that uncertainties are in the sigmainv.dat. Finally, we have uploaded all the input files necessary to run the quasi-dynamic model using Unicycle.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435744</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435744</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435743</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Recurrence Time and Size of Chilean Earthquakes Influenced by Geological Structure</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434828</identifier>
+        <datestamp>2023-10-12T11:28:34Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Yunbo Liu</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;数据文件用于将论文提交给JGR。相关详细信息可在随附的自述文件中找到。&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434828</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434828</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8434827</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>The data for A simulation study of the modulation of the geomagnetic field structure on the seasonal variation of ionospheric Sq currents</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435818</identifier>
+        <datestamp>2023-10-12T15:03:07Z</datestamp>
+        <setSpec>user-pyhep2023</setSpec>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Aman Desai</dc:creator>
+          <dc:date>2023-10-10</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;We present the pymcabc software which is a High Energy Physics toy toolkit for the ABC model. The ABC model is a pedagogical model that consists of three scalar particles of arbitrary masses. The only interaction among these particles occurs when all three of them are present together. The pymcabc software can calculate all the leading-order cross-sections as well as decay widths within the ABC model. The software can be used as an Event Generator to simulate all the scattering processes within the ABC model. Moreover, it simulates the decays associated with the heavy-particle final state, leading to a&amp;nbsp;2&amp;rarr;3&amp;nbsp;or a&amp;nbsp;2&amp;rarr;4&amp;nbsp;type final states within the ABC model. We also apply toy gaussian detector effects to simulate the detector response of a toy tracker for three-momentum measurements and a toy calorimeter for energy measurements. Using the results of the pymcabc software, we have also illustrated some well-known physics analyses techniques such as the analysis of the lineshape of a heavy propagator and recoil mass reconstruction.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435818</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435818</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/pyhep2023/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435817</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>PyHEP 2023 Workshop, 9-12 October 2023</dc:source>
+          <dc:title>pymcabc: A Particle Physics Toy Toolbox for the ABC Model</dc:title>
+          <dc:type>info:eu-repo/semantics/lecture</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433237</identifier>
+        <datestamp>2023-10-12T02:23:58Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Nikumbh, Akshaya</dc:creator>
+          <dc:creator>Lin, Pu</dc:creator>
+          <dc:creator>Paynter, David</dc:creator>
+          <dc:creator>Ming, YI</dc:creator>
+          <dc:date>2023-10-10</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Selected variables from a Geophysical Fluid Dynamics Laboratory&amp;#39;s (GFDL) global atmospheric model version 4.0 (AM4) for a horizontal resolution of ~25 km (c384). Details of the simulations are documented in a manuscript titled &amp;quot;Does increasing horizontal resolution improve the simulation of intense tropical rainfall?&amp;quot; to be submitted to the Geophysical Research letters.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433237</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433237</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433236</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Supporting data 3 for "Does increasing horizontal resolution improve the simulation of intense tropical rainfall?"</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435619</identifier>
+        <datestamp>2023-10-12T14:04:11Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Roman Y. Shopa</dc:creator>
+          <dc:creator>Kamil Dulski</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Data from the simulation for the J-PET detector with four sources, designed to test positronium imaging reconstruction algorithm.&amp;lt;br&amp;gt;
+Data generated with the J-PET Geant4 and analyzed with the J-PET Framework.&amp;lt;br&amp;gt;
+Data in form:&amp;lt;br&amp;gt;
+Deexcitation Hit2 X[cm], Deexcitation Hit2 Y[cm], Deexcitation Hit2 Z[cm], Deexcitation Hit2 time[ps],&amp;lt;br&amp;gt;
+Annihilation Hit1 X[cm], Annihilation Hit1 Y[cm], Annihilation Hit1 Z[cm], Annihilation Hit1 time[ps],&amp;lt;br&amp;gt;
+Annihilation Hit2 X[cm], Annihilation Hit2 Y[cm], Annihilation Hit2 Z[cm], Annihilation Hit2 time[ps]&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>We acknowledge the support by the Foundation for
+Polish Science through TEAM POIR.04.04.00-00-4204/17,
+the National Science Centre of Poland (through grants
+No. 2021/41/N/ST2/03950, 2021/42/A/ST2/00423,
+2021/43/B/ST2/02150), the Ministry of Education and
+Science through grant No. SPUB/SP/490528/2021, the
+Jagiellonian University via project CRP/0641.221.2020, as
+well as the SciMat and qLife Priority Research Areas
+budget under the program Excellence Initiative -
+Research University at the Jagiellonian University</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435619</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435619</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435618</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Multi-photon time-of-flight MLEM application for the positronium imaging in J-PET</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435051</identifier>
+        <datestamp>2023-10-12T11:53:28Z</datestamp>
+        <setSpec>user-19eng02-futureenergy</setSpec>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Elg, A.-P.</dc:creator>
+          <dc:creator>Houtzager, Ernest</dc:creator>
+          <dc:creator>Rietveld, Gert</dc:creator>
+          <dc:creator>Merev, A.</dc:creator>
+          <dc:creator>Hällström, J.</dc:creator>
+          <dc:creator>Havunen, J.</dc:creator>
+          <dc:creator>Meisner, Johann</dc:creator>
+          <dc:creator>Dedeoglu, S.</dc:creator>
+          <dc:creator>Bergman, A.</dc:creator>
+          <dc:date>2022-12-14</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;In order to calibrate high voltage dividers in testing laboratories and HVDC converter substations, a new measurement infrastructure for on-site calibration up to 1000 kV was established in 2013. A 1000 kV wide-band modular HVDC divider was built divided into stackable 200 kV HV modules for agile on-site assessment, with protection against damage from transients, and for measuring of ripple voltage. Nine 200 kV modules were built by the five NMIs and stacked to one 1000 kV divider and one 800 kV voltage divider. The scale factors of the two dividers were determined in a comparison campaign in June 2013, resulting in a combined expanded uncertainty better than 20 &amp;mu;V/V at 1000 kV, and better than 15 &amp;mu;V/V for 200 kV. Traceability of five modular systems have since been&amp;lt;br&amp;gt;
+maintained using three methods; where the first method is calibration of the HV resistance of each module and LV arm, calculating the scale factors. The second method uses the Hamon transfer method, applied by RISE with five 200 kV modules. The third method is by comparison of the scale factor which includes the LV arm against a lower voltage reference divider. This paper presents the stability and robustness of all divider systems from June 2013 to spring 2022. The long-term stability is presented for the resistance of both the high voltage and the low voltage arm as well as the scale factor. The result shows an unprecedented stability of a HV divider system.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435051</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435051</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8237743</dc:relation>
+          <dc:relation>https://zenodo.org/communities/19eng02-futureenergy/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435050</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Dataset: On the Stability of a Modular 1000 kV HVDC divider design</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433925</identifier>
+        <datestamp>2023-10-12T07:43:55Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>AI-PRISM Consortium</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Our second newsletter including information about our main achievements during this first year.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433925</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433925</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433924</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>communication, dissemination, newsletter, robotics, cobots, smart manudacturing</dc:subject>
+          <dc:title>AI-PRISM 2nd Newsletter - Anniversary</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8436036</identifier>
+        <datestamp>2023-10-12T15:55:01Z</datestamp>
+        <setSpec>user-dryad</setSpec>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Hayes, Sue M.</dc:creator>
+          <dc:creator>Boyd, Brendan P.</dc:creator>
+          <dc:creator>Israel, Alexandra M.</dc:creator>
+          <dc:creator>Stutchbury, Bridget J. M.</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Determining the drivers and mechanisms for first-year survival of migratory songbirds has been an understudied area in population dynamics due to the difficulty in tracking juveniles once they have dispersed from the natal site. With the advancement in miniaturization of radio-tags (battery life ~400 days) and the development of the Motus Wildlife Tracking System, we tracked 189 Wood Thrush nestlings through independence and to fall migration departure, and their return the following spring. Natal forest fragment size was not a good predictor of survival at any of the main life stages and onset of fall migration was predicted by fledge date but not natal fragment size. The percent forest cover in the landscape (at 2-km scale) had only a weak effect on fledgling survival. Survival probability was lowest for fledglings on their natal territory (70%, or 0.86 weekly survival probability), very high for juveniles as they explored the local landscape prior to fall migration (89%, or 0.99 weekly survival probability) and low during their first migration and wintering season (26%, or 0.95 weekly survival probability). To our knowledge, this is the first study to directly estimate annual apparent juvenile survival in a migratory songbird using year-round radio-tracking. Our study suggests that small forest fragments are important for the conservation for forest songbirds because they can support high survival of juveniles. &amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>&amp;lt;p&amp;gt;Funding provided by: Natural Sciences and Engineering Research Council of Canada&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/501100000038&amp;lt;br&amp;gt;Award Number: &amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5061/dryad.bcc2fqzk0</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8436036</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8422895</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8422897</dc:relation>
+          <dc:relation>https://zenodo.org/communities/dryad/</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Zero v1.0 Universal</dc:rights>
+          <dc:rights>https://creativecommons.org/publicdomain/zero/1.0/legalcode</dc:rights>
+          <dc:subject>fragment size</dc:subject>
+          <dc:subject>fledgling survival</dc:subject>
+          <dc:subject>pre-migration survival</dc:subject>
+          <dc:subject>apparent juvenile survival</dc:subject>
+          <dc:subject>fall migration timing</dc:subject>
+          <dc:subject>Wood Thrush</dc:subject>
+          <dc:subject>Motus</dc:subject>
+          <dc:title>Natal forest fragment size does not predict fledgling, pre-migration, or apparent annual survival in Wood Thrushes</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8406062</identifier>
+        <datestamp>2023-10-12T00:32:03Z</datestamp>
+        <setSpec>user-dryad</setSpec>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Aglissi, Janvier</dc:creator>
+          <dc:creator>A. Etotépé, Sogbohossou</dc:creator>
+          <dc:creator>Bauer, Hans</dc:creator>
+          <dc:date>2023-10-11</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;lt;span&amp;gt;The civil war in Côte d'Ivoire led to a hike in human disturbances and the extirpation of the African lion (&amp;lt;em&amp;gt;Panthera&amp;lt;/em&amp;gt; &amp;lt;em&amp;gt;leo&amp;lt;/em&amp;gt;) from the Comoé National Park (CNP). After the war, many efforts have been made to restore this ecosystem and management is considering the reintroduction of lions. In participatory management with people at the center of conservation, there is a need to discuss with communities the initiatives affecting their livelihoods. We assessed the acceptance of lion reintroduction by the local communities; through semi-structured questionnaires to 307 volunteer participants in surrounding 23 villages. Most respondents had knowledge of lions from CNP (93%, n=286). A generalized linear model (GLM) revealed that &amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;sex, profession, perceived benefits and risks, and an appreciation of the current management system are the main significant determinants for the acceptance of lion reintroduction in CNP.&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;  A large majority (73%, n=223) were in favor of the lion reintroduction with significant variance among socio-professional categories. The majority of respondents (81%, n=250) acknowledged having coexisted with lions, with previous lion conflicts reported by 20% (n = 61), and a willingness to coexist in the future by 74% (n = 227). More than 84% (n=260) believed that there would be benefits associated with lion reintroduction to CNP and 53% (n=162) believed that the potential benefits would be greater than the possible risks associated with lions. Most respondents (88%; n=270) confirmed the possibility of taking precautions to prevent future lion attacks. While only 42% (n = 129) of respondents felt that current management was participatory, most of them felt that it was acceptable (83%; n = 254). &amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;Our data shows a large degree of lion support, positive perceptions, and willingness to coexist with lions in the future. These results form part of a fundamental step in the direction for ethical reintroduction, as described by the IUCN reintroduction specialist group&amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;. &amp;lt;/span&amp;gt;&amp;lt;span&amp;gt;We recommend the improvement of the involvement of indigenous communities in potential reintroduction of lions, especially the pastoralists, and the sharing of any associated benefits.&amp;lt;/span&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>&amp;lt;p&amp;gt;Funding provided by: International Union for Conservation of Nature*&amp;lt;br&amp;gt;Crossref Funder Registry ID: &amp;lt;br&amp;gt;Award Number: AVBF-00072&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: German Technical Cooperation (GIZ of Côte d&amp;#39;Ivoire)*&amp;lt;br&amp;gt;Crossref Funder Registry ID: &amp;lt;br&amp;gt;Award Number: VN 1508-290- 22&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8406062</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8406062</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.22541/au.167303812.29090197/v1</dc:relation>
+          <dc:relation>https://doi.org/10.5061/dryad.9w0vt4bnd</dc:relation>
+          <dc:relation>https://zenodo.org/communities/dryad/</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8406061</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>MIT License</dc:rights>
+          <dc:rights>https://opensource.org/licenses/MIT</dc:rights>
+          <dc:subject>Databases</dc:subject>
+          <dc:subject>Acceptance of lion reintroduction in Comoé National Park</dc:subject>
+          <dc:subject>Côte d'Ivoire</dc:subject>
+          <dc:subject>West Africa</dc:subject>
+          <dc:title>Dataset of: Community perspectives on the prospect of lion (Panthera leo) reintroduction to Comoé National Park, Côte d'Ivoire (West Africa)</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435629</identifier>
+        <datestamp>2023-10-12T14:48:33Z</datestamp>
+        <setSpec>user-dryad</setSpec>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Fuentes, Roven Rommel</dc:creator>
+          <dc:creator>van Rengs, Willem M. J.</dc:creator>
+          <dc:creator>Wang, Yazhong</dc:creator>
+          <dc:creator>Underwood, Charles</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Modern commercial varieties of tomato (&amp;lt;em&amp;gt;Solanum lycopersicum&amp;lt;/em&amp;gt;) are typically F1 hybrids that are genetically heterozygous. Here we generated haplotype-aware assemblies of two different tomato commercial hybrids (Funtelle and Maxeza) using PacBio HiFi reads. The HiFi data was assembled using the Hifiasm assembler allowing for the generation of contigs that distinguish the two parental haplotypes (haplotype-aware assembly). Reference based scaffolding was used to generate the chromosome-scale assemblies available here. It should be noted that although the raw assembly manages to fully distinguish haplotypes we did not test whether the working reference sequence we make available here is fully phased at the chromosome level.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5061/dryad.931zcrjs4</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435629</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://zenodo.org/communities/dryad/</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Zero v1.0 Universal</dc:rights>
+          <dc:rights>https://creativecommons.org/publicdomain/zero/1.0/legalcode</dc:rights>
+          <dc:subject>Funtelle</dc:subject>
+          <dc:subject>Maxeza</dc:subject>
+          <dc:subject>genome assembly</dc:subject>
+          <dc:subject>tomato</dc:subject>
+          <dc:title>PacBio HiFi based haplotype-aware assemblies of tomato hybrid varieties Funtelle and Maxeza</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434673</identifier>
+        <datestamp>2023-10-12T10:18:48Z</datestamp>
+        <setSpec>user-dryad</setSpec>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Bedoya, Maria Alejandra</dc:creator>
+          <dc:creator>Thomas, William</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p class="MsoNormal"&amp;gt;Compared to their free-ranging counterparts, wild animals in captivity are subject to different conditions with lasting effects on their physiology and behavior. Alterations in gene expression in response to environmental changes occur upstream of physiological and behavioral phenotypes, but there are no experiments analyzing differential gene expression in captive vs. free-ranging mammals. We assessed gene expression profiles of three brain regions (cortex, olfactory bulb, and hippocampus) of wild juvenile shrews (&amp;lt;em&amp;gt;Sorex araneus&amp;lt;/em&amp;gt;) in comparison to shrews kept in captivity for two months. We found hundreds of differentially expressed genes in all three brain regions, suggesting a large and uniform captivity effect. Many of the downregulated genes in captive shrews significantly enrich pathways associated with neurodegenerative disease (p&amp;lt;0.001), oxidative phosphorylation (p&amp;lt;0.001), and genes encoding ribosomal proteins (p&amp;lt;0.001). Transcriptomic changes associated with captivity in the shrew resemble responses identified in several human pathologies, such as major depressive disorder and neurodegeneration. Thus, not only does captivity impact brain function and expression, but captivity effects may also confound analyses of natural physiological processes in wild individuals under captive conditions.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>&amp;lt;p&amp;gt;Funding provided by: Human Frontier Science Program&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/501100000854&amp;lt;br&amp;gt;Award Number: RGP0013/2019&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Funding provided by: Hearst Foundations&amp;lt;br&amp;gt;Crossref Funder Registry ID: http://dx.doi.org/10.13039/100000933&amp;lt;br&amp;gt;Award Number: &amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5061/dryad.qz612jmng</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434673</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8408014</dc:relation>
+          <dc:relation>https://zenodo.org/communities/dryad/</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Zero v1.0 Universal</dc:rights>
+          <dc:rights>https://creativecommons.org/publicdomain/zero/1.0/legalcode</dc:rights>
+          <dc:subject>captivity</dc:subject>
+          <dc:subject>RNAseq</dc:subject>
+          <dc:subject>Brain</dc:subject>
+          <dc:subject>shrew</dc:subject>
+          <dc:title>Large captivity effect based on gene expression comparisons between captive and wild shrew brains</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433929</identifier>
+        <datestamp>2023-10-12T08:40:12Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Jingying Pan</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;STORMS Checklist of the article,&amp;nbsp;&amp;lt;em&amp;gt;&amp;lt;strong&amp;gt;Correlation of oral microbiota with different immune responses to &amp;lt;/strong&amp;gt;&amp;lt;strong&amp;gt;antiretroviral therapy &amp;lt;/strong&amp;gt;&amp;lt;strong&amp;gt;in people &amp;lt;/strong&amp;gt;&amp;lt;strong&amp;gt;living&amp;lt;/strong&amp;gt;&amp;lt;strong&amp;gt; with &amp;lt;/strong&amp;gt;&amp;lt;strong&amp;gt;human immunodeficiency virus.&amp;lt;/strong&amp;gt;&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433929</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433929</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433928</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>STORMS Checklist of the article,Correlation of oral microbiota with different immune responses to antiretroviral therapy in people living with human immunodeficiency virus</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433947</identifier>
+        <datestamp>2023-10-12T07:51:38Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Larwubah</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Diabetic retinopathy (DR) is a condition caused by damage to the blood vessels in the retina, leading to abnormal blood vessel growth, swelling, and leakage. Salvia miltiorrhiza (SM), a traditional Chinese herb used for medicinal purposes, has shown potential benefits for treating DR due to its antioxidant, anti-inflammatory, vasodilatory, and anti-angiogenic effects. Yet, the molecular mechanism underlying SM&amp;rsquo;s therapeutic effects on DR is unclear. To address this issue, the current study used network pharmacology and molecular docking techniques to identify and validate potential mechanisms involved in SM&amp;rsquo;s treatment of DR.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Active constituents of SM were retrieved from the TCMSP, and DR-associated targets were collected from the GeneCards and Diaretinopathy databases. Overlapping targets between SM constituents and DR-associated targets were utilized to create the salvia miltiorrhiza constituents target-diabetic retinopathy network and protein-protein interaction network. Gene enrichment analysis identified potential therapeutic SM mechanisms in DR treatment, including biological processes, cellular components, molecular functions, and signaling pathways. Docking results confirmed stable interactions between SM constituents and DR targets.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;The study offers possible molecular mechanisms for treating DR using SM and suggests further wet lab experiments to corroborate the computational analysis findings. The findings provide a basis for additional research and the potential development of SM-based therapies for DR.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433947</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433947</dc:identifier>
+          <dc:language>ang</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433946</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Diabetic retinopathy; Salvia miltiorrhiza; Network pharmacology; Molecular docking; Gene enrichment analysis; Luteolin; Tanshinones IIA</dc:subject>
+          <dc:title>Supplementary data of the article "Identification and Validation of Molecular Mechanisms of Salvia Miltiorrhiza in Treating Diabetic Retinopathy: A Network Pharmacology and Molecular Docking Study."</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435168</identifier>
+        <datestamp>2023-10-12T12:33:05Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>sedaghatkish, Amir</dc:creator>
+          <dc:creator>Luetscher, Marc</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;These animations show the results of numerical simulation of ice fracture during melting process with two scenarios: one with considering free convection in water&amp;nbsp;and the other without free convection (just based on purely conduction model).&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435168</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435168</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435167</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Modeling the effect of free convection on permafrost melting-rates in frozen rock-clefts</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433407</identifier>
+        <datestamp>2023-10-12T04:02:43Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Yetong Li</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This is the paper code for &amp;quot;Influence of stratosphere-troposphere exchange on long-term trends of surface ozone in CMIP6&amp;quot;.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Contact the authors if you have any issues, email: 202221490010@mail.bnu.edu.cn&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433407</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433407</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433406</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Release code for paper entitled "Influence of stratosphere-troposphere exchange on long-term trends of surface ozone in CMIP6"</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435503</identifier>
+        <datestamp>2023-10-12T13:43:46Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Xing Wang</dc:creator>
+          <dc:creator>James W. Head</dc:creator>
+          <dc:creator>Yuan Chen</dc:creator>
+          <dc:creator>Feiyue Zhao</dc:creator>
+          <dc:creator>Mikhail A. Kreslavsky</dc:creator>
+          <dc:creator>Lionel Wilson</dc:creator>
+          <dc:creator>Yuqi Qian</dc:creator>
+          <dc:creator>Jianjun Liu</dc:creator>
+          <dc:creator>Chunlai Li</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This dataset contains the areal extents of the SPA central cryptomaria analyzed in Wang et al. (2023), as shown in Figure 8. The data is in &amp;#39;shafile&amp;#39; format and can be opened directly in ArcGIS software. The data is in the&amp;nbsp;stereographic projection centered at the center of SPA (191.1&amp;deg;E, 53.2&amp;deg;S; Garrick-Bethell and Zuber, 2009).&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;MinExt_SPACC=Minimum areal&amp;nbsp;extent&amp;nbsp;of the SPA central cryptomaria;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;MaxExt_SPACC=Maximum areal&amp;nbsp;extent&amp;nbsp;of the SPA central cryptomaria.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435503</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435503</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435502</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Moon</dc:subject>
+          <dc:subject>South Pole-Aitken basin</dc:subject>
+          <dc:subject>Cryptomare</dc:subject>
+          <dc:title>Areal Extents of the SPA Central Cryptomaria</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435680</identifier>
+        <datestamp>2023-10-12T14:26:21Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Zhao, Bingxin</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Here we share the local projection matrix for generating BLPCs for genetic risk prediction.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;We use imputed genetic variants (v3) from the UK Biobank, after overlapping with the HapMap3 reference panel.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;We generate BLPCs for the 1701 European independent genomics regions defined in Berisa and Pickrell (2016, PMC4731402).&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;In each region, we keep the top-rank PCs that can explain 65% variance among genetic variants.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;More details can be found at https://arxiv.org/abs/2203.12003&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>This is supplementary data for "On block-wise and reference panel-based estimators for genetic data prediction in high dimensions" (arXiv:2203.12003).</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435680</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435680</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435679</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>genetic risk prediction</dc:subject>
+          <dc:title>Genetic projection matrix of BLPCs in the UK Biobank</dc:title>
+          <dc:type>info:eu-repo/semantics/preprint</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435813</identifier>
+        <datestamp>2023-10-12T15:38:01Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Lisa V. Drummond</dc:creator>
+          <dc:creator>Philip Lynch</dc:creator>
+          <dc:creator>Alexandra G. Hanselman</dc:creator>
+          <dc:creator>Devin R. Becker</dc:creator>
+          <dc:creator>Scott A. Hughes</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Radiation-reaction fluxes and NIT interpolant data for paper &amp;quot;Extreme mass-ratio inspiral and waveforms for a spinning body into a Kerr black hole via osculating geodesics and near-identity transformations&amp;quot;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435813</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435813</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435812</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Supplementary data for paper "Extreme mass-ratio inspiral and waveforms for a spinning body into a Kerr black hole via osculating geodesics and near-identity transformations"</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433712</identifier>
+        <datestamp>2023-10-12T06:30:21Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>jie wu</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This study aims to investigate the correlation between nuclear power plant operator task complexity and electroencephalographic (EEG) features. We initially segmented the EEG signals based on operational steps and extracted approximately 120 temporal, spectral, and spectro-temporal features. Subsequently, the features were dimensionally reduced using an adaptive PCA method.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433712</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433712</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433711</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Research on Nuclear Power Plant Operational Task Complexity Assessment Method Based on Group Decision-Making and Deep Learning of EEG Signals</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435160</identifier>
+        <datestamp>2023-10-12T12:36:47Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Cao, Viet Dang</dc:creator>
+          <dc:creator>Kannan, Baskaran</dc:creator>
+          <dc:creator>Luo, Guangbin</dc:creator>
+          <dc:creator>Liu, Hui</dc:creator>
+          <dc:creator>Shanklin, John</dc:creator>
+          <dc:creator>Altpeter, Fredy</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Raw data for publication:&amp;nbsp;&amp;nbsp;Viet Dang Cao, Baskaran Kannan, Guangbin Luo, Hui Liu, John Shanklin, and Fredy Altpeter&amp;lt;span&amp;gt;. &amp;lt;/span&amp;gt;2023. Triacylglycerol, total fatty acid and biomass accumulation of metabolically engineered energycane grown under field conditions. GCB-Bioenergy&amp;nbsp;(accepted for publication).&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435160</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435160</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435159</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Bioenergy, energycane, lipids, biodiesel, biofuel, transgenic</dc:subject>
+          <dc:title>Raw data for publication: Cao et al. 2023. GCB-Bioenergy (accepted for publication).</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433919</identifier>
+        <datestamp>2023-10-12T07:35:02Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Runpeng Miao</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Folder: &amp;nbsp;&amp;nbsp; &amp;nbsp;GA-feature-subset-selection&amp;lt;br&amp;gt;
+File:&amp;nbsp;&amp;nbsp; &amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;nbsp;GA algorithm for feature subselection&amp;lt;br&amp;gt;
+Description:&amp;nbsp;&amp;nbsp; &amp;nbsp;The code implements a genetic algorithm approach for feature selection in machine learning using linear regression as the base model&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Folder: &amp;nbsp;&amp;nbsp; &amp;nbsp;Voting-regressor&amp;lt;br&amp;gt;
+File:&amp;nbsp;&amp;nbsp; &amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;nbsp;Feature importance ranking&amp;lt;br&amp;gt;
+Description:&amp;nbsp;&amp;nbsp; &amp;nbsp;This code implements the calculation of feature importance of all features by using the dataset of interest fitted in Decision Tree model&amp;nbsp;&amp;lt;br&amp;gt;
+File:&amp;nbsp;&amp;nbsp; &amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;nbsp;Bayesian optimization&amp;lt;br&amp;gt;
+Description:&amp;nbsp;&amp;nbsp; &amp;nbsp;The code will optimize each model separately using Bayesian Optimization and provide the best parameters and score for each model&amp;lt;br&amp;gt;
+File:&amp;nbsp;&amp;nbsp; &amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;nbsp;Voting regressor with 5 models&amp;lt;br&amp;gt;
+Description:&amp;nbsp;&amp;nbsp; &amp;nbsp;This code utilizes a voting regressor to ensemble five tree-based models, each with optimized hyperparameters, in order to achieve the best predictive capability for the model&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Folder: &amp;nbsp;&amp;nbsp; &amp;nbsp;Auto-data-splitting-by-article-ID&amp;lt;br&amp;gt;
+File: &amp;nbsp;&amp;nbsp; &amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;nbsp;Auto data splitting by article ID&amp;lt;br&amp;gt;
+Description:&amp;nbsp;&amp;nbsp; &amp;nbsp;Performs splitting of the database into test and training datasets from distinct sources (article ID)&amp;lt;br&amp;gt;
+File:&amp;nbsp;&amp;nbsp; &amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;nbsp;Bayes_opt + CV by auto datasplitting by article ID&amp;lt;br&amp;gt;
+Description:&amp;nbsp;&amp;nbsp; &amp;nbsp;The code employs Bayesian optimization to optimize the hyperparameters of the XGBoost model on diverse datasets obtained through the &amp;#39;extract_rows&amp;#39; function of the &amp;#39;Auto data splitting by article ID.py&amp;#39;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433919</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433919</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433918</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Machine-Learning-For-Laser-Ablation-In-Liquid</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433364</identifier>
+        <datestamp>2023-10-12T03:01:25Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Cheng, li</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Detect fabric wrinkles and flatten fabric&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433364</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433364</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433363</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>yolov5, cloth wrinkle</dc:subject>
+          <dc:title>wrinkle_yolov5</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8333281</identifier>
+        <datestamp>2023-10-12T01:34:35Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Ayumu Tsubosaka</dc:creator>
+          <dc:creator>Shumpei Ishikawa</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This dataset contains the spatial transcriptome dataset&amp;nbsp;of human gastric mucosa obtained by CosMx&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;A zip file contains the following folders and files:&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Folders&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;-&amp;nbsp;CellComposite folder: the composite immunofluorescent images of each FOV.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;- CellLabels folder: the cell definitions&amp;nbsp;images for each FOV determined during cell segmentation.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;- CellOverlay folder: the cell boundary images for each FOV&amp;nbsp;determined during cell segmentation.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;- CompartmentLabels folder: the subcellular compartment images for each FOV determined during cell segmentation. The compartment types are as follows:&amp;nbsp;0. Extracellular, 1. Nuclear, 2. Membrane, 3. Cytoplasmic&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;- RawMorphologyImages folder: raw morphological TIF images&amp;nbsp;for each FOV&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Files&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;- Run5458_{sample_name}_exprMat_file.csv:&amp;nbsp;cell expression matrix.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;- Run5458_{sample_name}_fov_positions_file.csv: each FOV relative position within global structure.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;- Run5458_{sample_name}_metadata_file.csv: the metadata of each cell.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;- Run5458_{sample_name}_tx_file.csv: the transcript file for each target gene and its position.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;- Run5458_{sample_name}-polygons.csv: the segmentation polygon file.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Citation&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;If you use this dataset for your research, please cite our paper.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Ayumu Tsubosaka, Daisuke Komura, Miwako Kakiuchi, Hiroto Katoh, Takumi Onoyama, Asami Yamamoto, Hiroyuki Abe, Yasuyuki Seto, Tetsuo Ushiku, Shumpei Ishikawa,&amp;nbsp;Stomach encyclopedia: Combined single-cell and spatial transcriptomics reveal cell diversity and homeostatic regulation of human stomach, Cell Reports, Volume 42, Issue 10, 2023, 113236,&amp;nbsp;https://doi.org/10.1016/j.celrep.2023.113236.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8333281</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8333281</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8333280</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Cell Reports, 42(10), (2023-10-12)</dc:source>
+          <dc:subject>Stomach</dc:subject>
+          <dc:subject>spatial transcriptome</dc:subject>
+          <dc:subject>Intestinal metaplasia</dc:subject>
+          <dc:subject>CosMx</dc:subject>
+          <dc:title>CosMx Spatial transcriptome dataset of human gastric mucosa</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8321258</identifier>
+        <datestamp>2023-10-12T05:35:16Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Thronsen, Elisabeth</dc:creator>
+          <dc:creator>Bergh, Tina</dc:creator>
+          <dc:creator>Thorsen, Tor I.</dc:creator>
+          <dc:creator>Christiansen, Emil F.</dc:creator>
+          <dc:creator>Frafjord, Jonas</dc:creator>
+          <dc:date>2023-09-06</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Codes and notebooks for&amp;nbsp;&amp;nbsp;&amp;quot;Scanning precession electron diffraction data analysis approaches for phase mapping of precipitates in aluminium alloys&amp;quot; published in Ultramicroscopy. The raw data needed to reproduce the results are found at&amp;nbsp;10.5281/zenodo.6645396. The github repository is found that&amp;nbsp;https://github.com/elisathr/SPED-phase-mapping.&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8321258</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8321258</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.6645396</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8321257</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Phase mapping</dc:subject>
+          <dc:subject>Transmission electron microscopy</dc:subject>
+          <dc:subject>Machine learning</dc:subject>
+          <dc:subject>Template matching</dc:subject>
+          <dc:subject>4D-STEM</dc:subject>
+          <dc:title>SPED phase mapping</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434297</identifier>
+        <datestamp>2023-10-12T08:50:46Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Don Enrico Buebos-Esteve</dc:creator>
+          <dc:creator>Nikki Heherson A. Dagamac</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This contains the novel code and supplementary file for the original research paper entitled &amp;quot;Spatiotemporal models of dengue epidemiology in the Philippines: &amp;nbsp;Integrating remote sensing and interpretable machine learning&amp;quot; by Don Enrico Buebos-Esteve and Nikki Heherson A. Dagamac&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434297</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434297</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8434296</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Remote sensing</dc:subject>
+          <dc:subject>Interpretable machine learning</dc:subject>
+          <dc:title>Spatiotemporal models of dengue epidemiology in the Philippines:  Integrating remote sensing and interpretable machine learning</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8417283</identifier>
+        <datestamp>2023-10-12T11:30:31Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Ormondroyd, Adam Neil</dc:creator>
+          <dc:creator>Handley, Will</dc:creator>
+          <dc:creator>Hobson, Mike</dc:creator>
+          <dc:creator>Lasenby, Anthony</dc:creator>
+          <dc:date>2023-10-07</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Nested sampling chains and analysis python code used to calculate tensions between cosmological datasets in&amp;nbsp;Balancing ACT: weighing prior dependency and global tensions of DR6 lensing with other datasets (link pending).&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;See the README for more detail.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8417283</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8417283</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8417282</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>methods: statistical</dc:subject>
+          <dc:subject>cosmological parameters</dc:subject>
+          <dc:subject>gravitational lensing: micro</dc:subject>
+          <dc:title>Balancing ACT: weighing prior dependency and global tensions of DR6 lensing with other datasets</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435446</identifier>
+        <datestamp>2023-10-12T14:01:11Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Darius Sas</dc:creator>
+          <dc:creator>Alessandro Gilardi</dc:creator>
+          <dc:creator>Ilaria Pigazzini</dc:creator>
+          <dc:creator>Francesca Arcelli Fontana</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;The dataset and replication package of the study &amp;quot;A continuous open source data collection platform for architectural technical debt assessment&amp;quot;.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Abstract&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Architectural decisions are the most important source of technical debt.&amp;nbsp; In recent years, researchers spent an increasing amount of effort investigating this specific category of technical debt, with quantitative methods, and in particular static analysis, being the most common approach to investigate such a topic.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;However, quantitative studies are susceptible, to varying degrees, to external validity threats, which hinder the generalisation of their findings.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;In response to this concern, researchers strive to expand the scope of their study by incorporating a larger number of projects into their analyses. This practice is typically executed on a case-by-case basis, necessitating substantial data collection efforts that have to be repeated for each new study.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;To address this issue, this paper presents our initial attempt at tackling this problem and enabling researchers to study architectural smells at large scale, a well-known indicator of architectural technical debt. Specifically, we introduce a novel approach to data collection pipeline that leverages Apache Airflow to continuously generate up-to-date, large-scale datasets using Arcan, a tool for architectural smells detection (or any other tool).&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Finally, we present the publicly-available dataset resulting from the first three months of execution of the pipeline, that includes over 30,000 analysed commits and releases from over 10,000 open source GitHub projects written in 5 different programming languages and amounting to over a billion of lines of code analysed.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435446</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435446</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435445</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>SANER, IEEE International Conference on Software Analysis, Evolution and Reengineering, Rovaniemi , Finland, 12-15 March 2024</dc:source>
+          <dc:subject>Architectural Smells</dc:subject>
+          <dc:subject>Technical Debt</dc:subject>
+          <dc:subject>Dependency Graph</dc:subject>
+          <dc:title>Dataset: A continuous open source data collection platform for architectural technical debt assessment</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435598</identifier>
+        <datestamp>2023-10-12T14:00:26Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Saiu Rita</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;&amp;Egrave; stato utilizzato il prospetto ANLYMD_11.8, pubblicato in EFSA Catalogue browser.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;Egrave; &amp;nbsp;stata fatta una parziale selezione delle metodiche (term) appropriate. La prima esclusione (Semaforo_1 rosso) ha escluso:&amp;lt;/p&amp;gt;
+
+&amp;lt;ul&amp;gt;
+	&amp;lt;li&amp;gt;deprecated / sconsigliato&amp;lt;/li&amp;gt;
+	&amp;lt;li&amp;gt;F003A, F007A, F005A, F006A, F004A&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;</dc:description>
+          <dc:description>ANLYMD_11.8_METODI_MIC rappresenta la semantica della corretta raccolta delle metodiche di analisi che serviranno a descrivere l'esito del referto del campione di laboratorio.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435598</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435598</dc:identifier>
+          <dc:language>ita</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435597</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>RADISAN</dc:subject>
+          <dc:title>Schema di raccolta dati dei metodi di analisi della base di dati MIC su RaDISAN flusso unico, costruito partendo da ANLYMD_11.8 di EFSA Catalogue Browser 1.2.14</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435949</identifier>
+        <datestamp>2023-10-12T15:48:09Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Khamlichi, Abderrahim</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Dataset for publication named: &amp;quot;Effects of coaxial cables on high-voltage lightning impulse measured parameters: A comparative between measurements and simulations&amp;quot;.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435949</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435949</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435948</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Measuring cables, high-voltage dividers, highvoltage measurement techniques, modelling</dc:subject>
+          <dc:title>Dataset for Effects of coaxial cables on high-voltage lightning impulse measured parameters: A comparative between measurements and simulations</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434568</identifier>
+        <datestamp>2023-10-12T09:57:34Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Freund, Robert</dc:creator>
+          <dc:creator>Marciniak, Christian D.</dc:creator>
+          <dc:creator>Monz, Thomas B.</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Raw data used to create plots accompanying the publication. Includes time traces from mixed-domain oscilloscope for COSH analysis as well as pre-processed data directly from commercial phase noise analyzer. Includes README.txt for notes on format and processing.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434568</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434568</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8434567</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Raw data</dc:subject>
+          <dc:title>A self-referenced optical phase noise analyzer for quantum technologies</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435468</identifier>
+        <datestamp>2023-10-12T13:11:12Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:contributor>Cucuzza, Stefano</dc:contributor>
+          <dc:creator>Zerbe, Oliver</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;The dataset contains all the experimental data and information used to refine the A4M4C dArmRP in the free and (KR)4 bound state from pseudocontact shifts. Individual modules are restraints during refinement.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435468</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435468</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435467</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Nature Communications, (2023-10-12)</dc:source>
+          <dc:title>Dataset for Protein Structure Refinement using PCS Restrains of the dArmRP A4M4C</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435957</identifier>
+        <datestamp>2023-10-12T15:43:16Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Hällström, Jari</dc:creator>
+          <dc:creator>Elg, Alf-Peter</dc:creator>
+          <dc:creator>Nieminen, Tatu</dc:creator>
+          <dc:creator>Havunen, Jussi</dc:creator>
+          <dc:creator>Zhao, Wei</dc:creator>
+          <dc:creator>Splinter, Imke</dc:creator>
+          <dc:creator>Rietveld, Gert</dc:creator>
+          <dc:creator>Kamphuis, Geert</dc:creator>
+          <dc:creator>Termorshuizen, Wim</dc:creator>
+          <dc:creator>van Nes, Paul</dc:creator>
+          <dc:creator>Lahti, Kari</dc:creator>
+          <dc:creator>Kujda, Mateusz</dc:creator>
+          <dc:creator>Passon, Stephan</dc:creator>
+          <dc:creator>Merev, Ahmet</dc:creator>
+          <dc:creator>Li, Chuansheng</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Dataset for publication&amp;lt;em&amp;gt; Linearity Extension of UHV Class Lightning Impulse Dividers up to 3000 kV&amp;lt;/em&amp;gt; by H&amp;auml;llstr&amp;ouml;m, Jari; Elg, Alf-Peter; Nieminen, Tatu; Havunen, Jussi; Zhao, Wei; Splinter, Imke; Rietveld, Gert; Kamphuis, Geert; Termorshuizen, Wim; van Nes, Paul; Lahti, Kari; Kujda, Mateusz; Passon, Stephan; Merev, Ahmet; Li, Chuansheng; &amp;lt;a href="https://doi.org/10.5281/zenodo.8208382"&amp;gt;https://doi.org/10.5281/zenodo.8208382&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>"This project 19ENG02 FutureEnergy has received funding from the EMPIR programme co-financed by the Participating States and from the European Union's Horizon 2020 research and innovation programme"</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435957</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435957</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435956</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Dataset for paper "Linearity Extension of UHV Class Lightning Impulse Dividers up to 3000 kV"</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433460</identifier>
+        <datestamp>2023-10-12T04:37:18Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Jannik Haas</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;This file contains the main outputs of the preprint: &amp;quot;Green hydrogen exports in New Zealand and Chile can improve electricity supply security if configured as local energy insurance&amp;quot;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433460</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433460</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433459</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>energy storage; strategic reserves; energy security; fully renewable systems; energy scarcity; green hydrogen exports.</dc:subject>
+          <dc:title>[Dataset] Green hydrogen exports in New Zealand and Chile can improve electricity supply security if configured as local energy insurance</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435285</identifier>
+        <datestamp>2023-10-12T12:42:17Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Giacomo Di Foggia</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Dataset containing information regarding variables used to analyse some drivers of meeting 2030 renewable energy targets&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435285</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435285</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435284</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>res-e targets</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433981</identifier>
+        <datestamp>2023-10-12T07:59:29Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Peter Oberosler</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Arbeitsbericht: Fasnachtsbeginn in Sautens: &amp;bdquo;Bear Infongen&amp;ldquo;;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Feldforschung in Tirol, Mozarteum Salzburg / Standort Innsbruck, Musikalische Ethnologie, Haus der Musik, Universit&amp;auml;tsstra&amp;szlig;e 1;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;18. Februar 2017;&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;&amp;nbsp;&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>Ötztal, Sautens</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433981</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433981</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433980</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Fasnacht</dc:subject>
+          <dc:title>Arbeitsbericht: Fasnachtsbeginn in Sautens: "Bear Infongen"</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433320</identifier>
+        <datestamp>2023-10-12T02:35:35Z</datestamp>
+        <setSpec>openaire</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Mora-Campos, Andrea</dc:creator>
+          <dc:creator>Matas, Lautaro</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Presentaci&amp;oacute;n llevada a cabo en&amp;nbsp;The role of OA digital infrastructure at the regional level in LAC and the EULAC&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433320</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433320</dc:identifier>
+          <dc:language>eng</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433319</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>open science</dc:subject>
+          <dc:subject>latinoamerica</dc:subject>
+          <dc:title>The role of OA digital infrastructure at the regional level in LAC and the EU   LA Referencia Red Latinoamericana de repositorios de Acceso Abierto</dc:title>
+          <dc:type>info:eu-repo/semantics/lecture</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8435041</identifier>
+        <datestamp>2023-10-12T11:52:22Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Khazar Najimbayli</dc:creator>
+          <dc:date>2023-06-30</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Bu məqalə iş və zaman araşdırmasının vacibliyini, zaman standartlarını təsvir edir və vurğulayır, əlavə olaraq onların tətbiqi sahəsinin praktik n&amp;uuml;munəsini &amp;ouml;z&amp;uuml;ndə ehtiva edir. İstənilən m&amp;uuml;əssisə zaman araşdırması &amp;uuml;sullarından istifadə və əməyin qiymətləndirilməsi metodologiyalarının d&amp;uuml;zg&amp;uuml;n tətbiqi ilə inkişaf etdirilə bilər. İdarə&amp;ccedil;ilər həmişə bacardıqca demək olar ki, hər bir istehsal m&amp;uuml;əssisəsində istehsal vaxtını minimuma endirməyə &amp;ccedil;alışırlar. İnkişaf&amp;nbsp; xammaldan daha səmərəli istifadə, enerjiyə qənaət, texnikadan effektiv istifadə, iş zamanının azaldılması, y&amp;uuml;ksək məhsuldarlıq, y&amp;uuml;ksək mənfəət və s. ilə əldə edilə bilər. Bu tədqiqat işi bir-hissəli axın, eyni-zamanlı (parallel) istehsal, dəzgah və metod optimallaşdırılması və s. kimi istehsalın təkmilləşdirilməsi, zaman və xərclərin azaldılması &amp;uuml;sullarının bir &amp;ccedil;ox tətbiqini &amp;ouml;z&amp;uuml;ndə ehtiva edir. D&amp;uuml;zg&amp;uuml;n avadanlığın se&amp;ccedil;ilməsi prosesi o qədər vacibdir ki, bununla istehsal ki&amp;ccedil;ik addımlı təkmilləşdirmələrdən fərqli olaraq b&amp;ouml;y&amp;uuml;k &amp;ouml;l&amp;ccedil;&amp;uuml;də optimallaşdırıla bilər. İstehsal x&amp;uuml;susiyyətlərindən və onun bazar və x&amp;uuml;susən də keyfiyyət tələblərindən asılı olaraq bu &amp;uuml;sulların faydası və təsiri bir-birindən fərqlidir. Dəyər qatmayan proseslərin aradan qaldırılması istehsal&amp;ccedil;ılara b&amp;uuml;t&amp;uuml;n keyfiyyət amillərinə diqqət yetirmək &amp;uuml;&amp;ccedil;&amp;uuml;n b&amp;ouml;y&amp;uuml;k şans verir və bununla da demək olar ki, b&amp;uuml;t&amp;uuml;n istehsal m&amp;uuml;ssəti istehsal&amp;ccedil;ının real hədəfinə sərf olunur.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8435041</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8435041</dc:identifier>
+          <dc:language>aze</dc:language>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8435040</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Zaman araşdırması, işin qiymətləndirilməsi, bir-hissəli axın, eyni-zamanlı istehsal, dəzgah optimallaşdırılması</dc:subject>
+          <dc:title>MƏHSULDARLIQ VƏ SƏMƏRƏLİLİYİN ARTIRILMASI MƏQSƏDİ İLƏ İSTEHSAL SİSTEMLƏRİNDƏ İŞ VƏ ZAMAN ARAŞDIRMASININ TƏTBİQİ</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8434443</identifier>
+        <datestamp>2023-10-12T09:23:57Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Arsalan Shahzad</dc:creator>
+          <dc:date>2022-08-18</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;In Pakistan, the popularity of the internet has changed the media dynamics and has transformed their characteristics. In Pakistan, the use of digital media has advanced tremendously, which is why Pakistani journalists are utilizing mobile phones as a journalistic tool to explain their stories in different styles. For all these reasons, this research study will investigate the techniques and&amp;nbsp;practices of journalists as they use mobile phones for journalism.&amp;nbsp;&amp;lt;br&amp;gt;
+This research paper will covered journalistic storytelling via mobile phones, which will be based on a methodological investigation of mobile journalism techniques or methods for&amp;nbsp; journalists. This analysis will analyze the ways reporters interpret their own beat storis through mobile phones. A detailed questionnaire will be filled by journalists who use mobile as&amp;nbsp;a&amp;nbsp; journalistic tool for their stories. This research study will shed light on the characteristics of mobile journalism in Pakistan, how they use mobile for journalism and how it differs from&amp;nbsp;ournalists working for TV.&amp;lt;/p&amp;gt;</dc:description>
+          <dc:description>I am working on this research paper under the supervision of Dr. Naveed Iqbal.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8434443</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8434443</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8434442</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:subject>Mobile journalism</dc:subject>
+          <dc:subject>Mojo</dc:subject>
+          <dc:title>Transformation of  Pakistan Media: A Quantitative Analysis of Mobile Journalism Practices</dc:title>
+          <dc:type>info:eu-repo/semantics/workingPaper</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433416</identifier>
+        <datestamp>2023-10-12T04:01:49Z</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Akomoneh Elvis Achondou</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>&amp;lt;p&amp;gt;Figure S1: The putative genetic organization of (a) enterobactin, EntF (b) actinorhodin polyketide putative beta-ketoacyl synthase 1 and 2 (c) lantipeptide-class-ii peptide (d) LAP (Linear azol(in)e-containing peptides) (e) Butyrolactone.&amp;lt;/p&amp;gt;
+
+&amp;lt;p&amp;gt;Figure S2: Supplementary Figure 2: Putative genetic organization of (a) enterobactin, EntF and (b) corresponding three peptides identified using LC-MS system&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433416</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433416</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433415</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:title>Identification of NRPS and PKS genes in Rothia dentocariosa isolated from oropharyngeal swabs of men who have sex with men with inhibitory activity against pathogenic Neisseria species</dc:title>
+          <dc:type>info:eu-repo/semantics/article</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:8433675</identifier>
+        <datestamp>2023-10-12T14:26:58Z</datestamp>
+        <setSpec>software</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Martin Fenner</dc:creator>
+          <dc:date>2023-10-12</dc:date>
+          <dc:description>No description provided.</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.8433675</dc:identifier>
+          <dc:identifier>oai:zenodo.org:8433675</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://github.com/front-matter/rogue-scholar-notebooks/tree/0.8</dc:relation>
+          <dc:relation>https://doi.org/10.5281/zenodo.8433674</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Other (Open)</dc:rights>
+          <dc:title>front-matter/rogue-scholar-notebooks: Initial public release</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <resumptionToken expirationDate="2026-12-25T16:56:13Z" cursor="0" completeListSize="322">.eJxdjs1u4jAAhN_F16WV7YRI4dYfYhqIWSJiO75Ujh1IsAMRBBKo-u5l29N2NJq5fBrNBziVpQET-DgOvBCPPYgxDgM89kegVdsSTPAI2F4dtycw-QCb46EBE4Ah9h4QfEB4DeHk23--E4zAed_V7n8GBb-YpuyUUZ36eyw39XCHD6p-Nxp8jsBJHw_Ovdf3TyAi7pzjAUnCNjkOz4Yw30QhMtzZ132EpIjHjFSusNIZQg9Pg-TFa1wbHBPmpr5ila_scMlFfMki6j39E1bPwcLnqWVVmSGX4zRjNiTZPqYa-91SJMMqlSuFK8FgNV8zOs_FFuacdWnWBrlwPzs3xvfija-teyvI8JLYNlMEzZUXRcmULuhOe3KQN4XimfFatWRRtcKmV4TeuJDzJaHpz86F9mnG9S7v01nWcztkmqBEQQYlRhs6bWPTT58Xs9YVTWiLK-r1vRcitoWI7__Dq5wlnW7YrvBiq6_oKjm96GbVmZ0-Jy9-Dz6_AGSVl_A.ay6ftQ._FRZbqd8E6Gx_4uJpdHHg88ZkfE</resumptionToken>
+  </ListRecords>
+</OAI-PMH>

@@ -1,0 +1,13 @@
+{
+  "ejercicio": "ej2",
+  "operacion": "Identify",
+  "url_solicitada": "https://zenodo.org/oai2d?verb=Identify",
+  "url_final": "https://zenodo.org/oai2d?verb=Identify",
+  "estado_http": 200,
+  "parametros": {
+    "verb": "Identify"
+  },
+  "content_type": "text/xml; charset=utf-8",
+  "fecha_http": "Fri, 25 Dec 2026 16:54:12 GMT",
+  "guardada_utc": "2026-12-25T16:54:12.404121+00:00"
+}
